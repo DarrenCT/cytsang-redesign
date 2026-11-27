@@ -1,6 +1,6 @@
 {
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "en": "Testing ",
     "tc": "Testing",
     "sc": "Testing"
