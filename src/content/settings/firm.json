@@ -1,9 +1,9 @@
 {
   "announcement": {
-    "enabled": false,
-    "en": "",
-    "tc": "",
-    "sc": ""
+    "enabled": true,
+    "en": "Testing ",
+    "tc": "Testing",
+    "sc": "Testing"
   },
   "name": "C.Y. Tsang & Co., Solicitors",
   "shortName": "C.Y. Tsang & Co.",
