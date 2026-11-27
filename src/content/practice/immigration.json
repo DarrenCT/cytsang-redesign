@@ -1,0 +1,97 @@
+{
+  "title": "Immigration",
+  "order": 11,
+  "icon": "globe",
+  "kind": "advisory",
+  "featured": false,
+  "summary": "Visa and residence applications for individuals, families, and employers.",
+  "lede": "Visa and residence applications for individuals, families, and employers bringing people to Hong Kong.",
+  "overview": "A well-prepared application is the surest way to avoid delay. We identify the right category for your circumstances, assemble the supporting evidence, and deal with the Immigration Department on your behalf.\n\nWe assist individuals and families relocating to Hong Kong, as well as employers sponsoring staff from overseas and the Mainland.",
+  "matters": [
+    "Employment visas",
+    "Investment & entrepreneur visas",
+    "Dependant visas",
+    "Talent admission schemes",
+    "Right of abode & permanent residence",
+    "Extensions & changes of sponsorship"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/employment.json",
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/family.json",
+    "src/content/practice/china-attesting.json"
+  ],
+  "faqs": [
+    {
+      "q": "How long does an application take?",
+      "a": "It varies with the type of visa and the Immigration Department's workload. We give you an estimate when we review your documents and keep you updated as the application progresses."
+    },
+    {
+      "q": "Can you help if an application has been refused?",
+      "a": "Often, yes. Depending on the reasons given, there may be grounds to ask for reconsideration or to make a fresh application with stronger supporting evidence."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a move to Hong Kong?",
+    "text": "Tell us about your circumstances and we'll advise on the most suitable route."
+  },
+  "tc": {
+    "title": "移民及入境簽證",
+    "summary": "為個人、家庭及香港僱主辦理各類來港簽證、人才計劃及居留權申請。",
+    "lede": "協助個人、家庭及本地僱主處理各類香港入境簽證及居留申請。",
+    "overview": "周詳齊備的申請文件是避免延誤的最佳關鍵。我們會按您的實際背景物色最合適的簽證類別，整理支持文件，並代表您與香港入境事務處跟進。\n\n我們協助計劃移居香港的個人及家庭，亦為本地企業從海外及中國內地引進人才提供簽證支援。",
+    "matters": [
+      "工作簽證（一般就業政策／輸入內地人才計劃）",
+      "投資及企業家來港簽證",
+      "受養人簽證",
+      "各項人才入境計劃",
+      "核實永久性居民身份證資格及居留權",
+      "簽證延期及轉換擔保僱主"
+    ],
+    "faqs": [
+      {
+        "q": "簽證申請一般需要多長時間審批？",
+        "a": "視乎簽證類別及入境事務處當時的工作量而定。審閱您的文件後，我們會提供預計時間表，並在申請過程中持續匯報進度。"
+      },
+      {
+        "q": "如申請曾被拒絕，你們可以協助跟進嗎？",
+        "a": "多數情況下可以。視乎拒簽理由，我們可評估是否有理據要求覆核，或準備更充分的支持證據重新遞交申請。"
+      }
+    ],
+    "cta": {
+      "heading": "計劃來港工作、投資或定居？",
+      "text": "告訴我們您的情況，我們會為您分析最合適的申請途徑。"
+    }
+  },
+  "sc": {
+    "title": "移民及入境签证",
+    "summary": "为个人、家庭及香港雇主办理各类来港签证、人才计划及居留权申请。",
+    "lede": "协助个人、家庭及本地雇主处理各类香港入境签证及居留申请。",
+    "overview": "周详齐备的申请文件是避免延误的最佳关键。我们会按您的实际背景物色最合适的签证类别，整理支持文件，并代表您与香港入境事务处跟进。\n\n我们协助计划移居香港的个人及家庭，亦为本地企业从海外及中国内地引进人才提供签证支援。",
+    "matters": [
+      "工作签证（一般就业政策／输入内地人才计划）",
+      "投资及企业家来港签证",
+      "受养人签证",
+      "各项人才入境计划",
+      "核实永久性居民身份证资格及居留权",
+      "签证延期及转换担保雇主"
+    ],
+    "faqs": [
+      {
+        "q": "签证申请一般需要多长时间审批？",
+        "a": "视乎签证类别及入境事务处当时的工作量而定。审阅您的文件后，我们会提供预计时间表，并在申请过程中持续汇报进度。"
+      },
+      {
+        "q": "如申请曾被拒绝，你们可以协助跟进吗？",
+        "a": "多数情况下可以。视乎拒签理由，我们可评估是否有理据要求复核，或准备更充分的支持证据重新递交申请。"
+      }
+    ],
+    "cta": {
+      "heading": "计划来港工作、投资或定居？",
+      "text": "告诉我们您的情况，我们会为您分析最合适的申请途径。"
+    }
+  }
+}

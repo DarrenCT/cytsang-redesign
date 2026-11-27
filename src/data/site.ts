@@ -1,36 +1,95 @@
-// Firm facts. Source of truth: docs/content-inventory.md
+// Firm settings & CMS-editable static pages.
+// Managed via Pages CMS at src/content/settings/firm.json & pages.json.
+
+import firmRaw from '../content/settings/firm.json';
+import pagesRaw from '../content/settings/pages.json';
+import { ui, type Locale } from '../i18n/ui';
+import { pickText, url } from '../i18n/utils';
+
+export { url };
+
+export const firm = firmRaw;
+export const cmsPages = pagesRaw;
+
+export const isDemo = import.meta.env.PUBLIC_IS_DEMO !== 'false';
 
 export const site = {
-  name: 'C.Y. Tsang & Co., Solicitors',
-  shortName: 'C.Y. Tsang & Co.',
-  nameZh: '曾重瑜律師事務所',
-  founded: 2007,
-  description:
-    'C.Y. Tsang & Co., Solicitors — a Hong Kong law firm founded in 2007, focused on civil and criminal litigation alongside corporate, trust, probate and conveyancing work.',
+  name: firm.name,
+  shortName: firm.shortName,
+  nameZh: firm.nameTc,
+  founded: firm.founded,
+  tel: firm.tel,
+  telHref: firm.telHref,
+  fax: firm.fax,
+  email: firm.email,
   address: {
-    lines: ['23/F, Kam Sang Building', 'No. 257 Des Voeux Road Central', 'Sheung Wan, Hong Kong'],
-    oneLine: '23/F, Kam Sang Building, 257 Des Voeux Road Central, Sheung Wan, Hong Kong',
-    note: 'Above Sheung Wan MTR Station, Exit B',
-    mapQuery: 'Kam Sang Building, 257 Des Voeux Road Central, Sheung Wan, Hong Kong',
+    lines: firm.address.linesEn,
+    oneLine: firm.address.oneLineEn,
+    note: firm.address.noteEn,
+    mapQuery: firm.address.mapQuery,
   },
-  tel: '3583 2601',
-  telHref: 'tel:+85235832601',
-  fax: '3583 2604',
-  email: 'info@cytsang.com',
 };
 
-export const nav = [
-  { label: 'The Firm', short: 'The Firm', path: '/about/' },
-  { label: 'Practice Areas', short: 'Practice', path: '/practice/' },
-  { label: 'Our People', short: 'People', path: '/people/' },
-  { label: 'Contact', short: 'Contact', path: '/contact/' },
-];
-
-/** Prefix an internal path with the configured base (e.g. /cytsang-redesign on GitHub Pages). */
-export function url(path = '/'): string {
-  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-  return `${base}${path.startsWith('/') ? path : `/${path}`}`;
+export function getNav(locale: Locale) {
+  const t = ui[locale].nav;
+  return [
+    { label: t.about.label, short: t.about.short, path: '/about/' },
+    { label: t.practice.label, short: t.practice.short, path: '/practice/' },
+    { label: t.people.label, short: t.people.short, path: '/people/' },
+    { label: t.contact.label, short: t.contact.short, path: '/contact/' },
+  ];
 }
 
-export const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address.mapQuery)}`;
-export const mapsEmbed = `https://www.google.com/maps?q=${encodeURIComponent(site.address.mapQuery)}&z=17&output=embed`;
+export function getFirmName(locale: Locale): string {
+  if (locale === 'tc') return firm.nameTc;
+  if (locale === 'sc') return firm.nameSc;
+  return firm.name;
+}
+
+export function getFirmSubName(locale: Locale): string {
+  if (locale === 'sc') return firm.nameSc;
+  return firm.nameTc;
+}
+
+export function getAddress(locale: Locale) {
+  if (locale === 'tc') {
+    return {
+      lines: firm.address.linesTc,
+      oneLine: firm.address.oneLineTc,
+      note: firm.address.noteTc,
+    };
+  }
+  if (locale === 'sc') {
+    return {
+      lines: firm.address.linesSc,
+      oneLine: firm.address.oneLineSc,
+      note: firm.address.noteSc,
+    };
+  }
+  return {
+    lines: firm.address.linesEn,
+    oneLine: firm.address.oneLineEn,
+    note: firm.address.noteEn,
+  };
+}
+
+export function getOfficeHours(locale: Locale): string {
+  return pickText(locale, firm.officeHours.en, firm.officeHours.tc, firm.officeHours.sc);
+}
+
+export function getAnnouncement(locale: Locale): string | null {
+  if (!firm.announcement?.enabled) return null;
+  const text = pickText(locale, firm.announcement.en, firm.announcement.tc, firm.announcement.sc);
+  return text || null;
+}
+
+export function getUsefulLinks(locale: Locale) {
+  return firm.links.map((item) => ({
+    label: pickText(locale, item.en, item.tc, item.sc),
+    url: item.url,
+  }));
+}
+
+export const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(firm.address.mapQuery)}`;
+export const appleMapsLink = `https://maps.apple.com/?q=${encodeURIComponent(firm.address.mapQuery)}`;
+export const mapsEmbed = `https://www.google.com/maps?q=${encodeURIComponent(firm.address.mapQuery)}&z=17&output=embed`;

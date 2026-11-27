@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import SubHero from '../components/SubHero.astro';
+import ContactInfo from '../components/ContactInfo.astro';
+import OfficeMap from '../components/OfficeMap.astro';
+import { ui, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const page = ui[locale].contactPage;
+---
+
+<Base locale={locale} title={page.title} description={page.description}>
+  <SubHero
+    locale={locale}
+    eyebrow={page.eyebrow}
+    title={page.heroTitle}
+    lede={page.heroLede}
+    crumbs={[{ label: page.title }]}
+  />
+  <section class="block">
+    <div class="wrap">
+      <div class="contact">
+        <ContactInfo locale={locale} showDisclaimer={true} />
+        <OfficeMap locale={locale} />
+      </div>
+    </div>
+  </section>
+</Base>

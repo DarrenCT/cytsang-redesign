@@ -1,0 +1,96 @@
+{
+  "title": "Insolvency & Bankruptcy",
+  "order": 12,
+  "icon": "chart",
+  "kind": "contentious",
+  "featured": false,
+  "summary": "Statutory demands, winding-up, bankruptcy, and debt recovery.",
+  "lede": "Advice for creditors, companies, and individuals in financial difficulty — from statutory demands to winding-up and bankruptcy proceedings.",
+  "overview": "Insolvency moves quickly, and the first decisions often matter most. We advise creditors on the most effective way to recover what they are owed, and debtors on how to respond when demands and petitions arrive.\n\nThe firm handles bankruptcy and winding-up matters as part of its litigation practice, and gives directors and individuals a realistic view of their position and their options.",
+  "matters": [
+    "Statutory demands",
+    "Winding-up petitions",
+    "Bankruptcy petitions",
+    "Debt recovery & enforcement",
+    "Advice to directors",
+    "Proofs of debt"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/civil-litigation.json",
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/employment.json"
+  ],
+  "faqs": [
+    {
+      "q": "A customer owes us money. Is a winding-up petition the right route?",
+      "a": "It can be effective where the debt is clearly due and undisputed. The court will not allow a petition to be used to pressure a debtor over a genuinely disputed debt, so we assess the position carefully before recommending it."
+    },
+    {
+      "q": "I've been served with a statutory demand. What now?",
+      "a": "Do not ignore it. The time to respond is short, and failing to act can lead to a bankruptcy or winding-up petition. Take advice straight away."
+    }
+  ],
+  "cta": {
+    "heading": "Owed money, or under pressure from creditors?",
+    "text": "Speak with us promptly. The options narrow quickly once proceedings begin."
+  },
+  "tc": {
+    "title": "清盤及破產",
+    "summary": "法定要求償債書、公司清盤、個人破產呈請及追討債項。",
+    "lede": "為債權人、陷入財政困難的公司及個人提供法律意見——由法定要求償債書以至清盤及破產程序。",
+    "overview": "清盤及破產程序節奏緊迫，初期決策往往至關重要。我們協助債權人以最有效途徑追討欠款，亦協助債務人在接獲催款通知或呈請時妥善應對。\n\n破產及清盤是本所訴訟業務的重要部分，我們為公司董事及個人提供務實的處境評估與應對策略。",
+    "matters": [
+      "法定要求償債書（Statutory Demands）",
+      "公司清盤呈請及抗辯",
+      "個人破產呈請及抗辯",
+      "債項追討及判決執行",
+      "董事責任法律意見",
+      "債權證明表申報"
+    ],
+    "faqs": [
+      {
+        "q": "客戶拖欠款項，直接提出清盤呈請合適嗎？",
+        "a": "如債項明確到期且並無爭議，清盤呈請可以相當有效。但法院不會容許以清盤呈請向存在真正爭議的債務施壓，因此我們在建議採取行動前會審慎評估。"
+      },
+      {
+        "q": "我收到了法定要求償債書，應該怎麼辦？",
+        "a": "切勿置之不理。回應時限非常短促，延誤處理可能導致破產或清盤呈請。請立即尋求法律意見。"
+      }
+    ],
+    "cta": {
+      "heading": "面對欠款追討或債權人壓力？",
+      "text": "請盡快與我們聯絡。一旦進入法律程序，可行選擇將迅速收窄。"
+    }
+  },
+  "sc": {
+    "title": "清盘及破产",
+    "summary": "法定要求偿债书、公司清盘、个人破产呈请及追讨债项。",
+    "lede": "为债权人、陷入财政困难的公司及个人提供法律意见——由法定要求偿债书以至清盘及破产程序。",
+    "overview": "清盘及破产程序节奏紧迫，初期决策往往至关重要。我们协助债权人以最有效途径追讨欠款，亦协助债务人在接获催款通知或呈请时妥善应对。\n\n破产及清盘是本所诉讼业务的重要部分，我们为公司董事及个人提供务实的处境评估与应对策略。",
+    "matters": [
+      "法定要求偿债书（Statutory Demands）",
+      "公司清盘呈请及抗辩",
+      "个人破产呈请及抗辩",
+      "债项追讨及判决执行",
+      "董事责任法律意见",
+      "债权证明表申报"
+    ],
+    "faqs": [
+      {
+        "q": "客户拖欠款项，直接提出清盘呈请合适吗？",
+        "a": "如债项明确到期且并无争议，清盘呈请可以相当有效。但法院不会容许以清盘呈请向存在真正争议的债务施压，因此我们在建议采取行动前会审慎评估。"
+      },
+      {
+        "q": "我收到了法定要求偿债书，应该怎么办？",
+        "a": "切勿置之不理。回应时限非常短促，延误处理可能导致破产或清盘呈请。请立即寻求法律意见。"
+      }
+    ],
+    "cta": {
+      "heading": "面对欠款追讨或债权人压力？",
+      "text": "请尽快与我们联络。一旦进入法律程序，可行选择将迅速收窄。"
+    }
+  }
+}

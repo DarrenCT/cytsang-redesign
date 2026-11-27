@@ -1,0 +1,33 @@
+{
+  "name": "Ms. Lee Pik Kuen Anne",
+  "role": "Consultant",
+  "active": true,
+  "featuredOnHome": false,
+  "group": "team",
+  "order": 4,
+  "photo": "",
+  "initial": "L",
+  "summary": "",
+  "practice": "",
+  "academic": [],
+  "admissions": [],
+  "qualifications": [],
+  "tc": {
+    "name": "李碧娟律師",
+    "role": "顧問律師",
+    "summary": "",
+    "practice": "",
+    "academic": [],
+    "admissions": [],
+    "qualifications": []
+  },
+  "sc": {
+    "name": "李碧娟律师",
+    "role": "顾问律师",
+    "summary": "",
+    "practice": "",
+    "academic": [],
+    "admissions": [],
+    "qualifications": []
+  }
+}

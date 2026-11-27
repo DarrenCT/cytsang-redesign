@@ -1,0 +1,13 @@
+---
+interface Props {
+  photo: string | null;
+  initial: string;
+  name: string;
+}
+
+const { photo, initial, name } = Astro.props;
+---
+
+<div class="avatar" aria-hidden={photo ? undefined : 'true'}>
+  {photo ? <img src={photo} alt={name} loading="lazy" decoding="async" /> : initial}
+</div>

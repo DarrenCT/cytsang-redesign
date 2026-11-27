@@ -1,0 +1,97 @@
+{
+  "title": "Employment, Privacy & Discrimination",
+  "order": 10,
+  "icon": "users",
+  "kind": "contentious",
+  "featured": false,
+  "summary": "Employment contracts and disputes, personal data, and discrimination matters.",
+  "lede": "Advice on the working relationship from hiring to exit — including personal data obligations and discrimination complaints.",
+  "overview": "Most employment problems are easier to resolve early. We help clients understand their rights and obligations under the contract and the Employment Ordinance, and find a practical way forward before positions harden.\n\nWhere a dispute cannot be avoided, we advise on claims arising from dismissal, unpaid entitlements, restrictive covenants, discrimination, and the handling of personal data.",
+  "matters": [
+    "Employment contracts & policies",
+    "Termination & dismissal disputes",
+    "Preparing Labour Tribunal claims",
+    "Restrictive covenants",
+    "Discrimination complaints",
+    "Personal data & data access requests"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/civil-litigation.json",
+    "src/content/practice/personal-injury.json",
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/immigration.json"
+  ],
+  "faqs": [
+    {
+      "q": "Can a lawyer represent me at the Labour Tribunal?",
+      "a": "No — parties appear in person at the Labour Tribunal. We can advise on your claim and help you prepare your documents, and we can represent you if the matter is transferred or appealed to the courts."
+    },
+    {
+      "q": "How quickly do I need to act?",
+      "a": "Time limits apply to employment and discrimination claims, and some are short. Take advice promptly after a dismissal or incident, while documents and recollections are still fresh."
+    }
+  ],
+  "cta": {
+    "heading": "Dealing with a workplace issue?",
+    "text": "Speak with us about your position before matters escalate."
+  },
+  "tc": {
+    "title": "僱傭、私隱及歧視",
+    "summary": "僱傭合約及勞資糾紛、個人資料私隱及反歧視相關法律事務。",
+    "lede": "涵蓋由入職至離職的僱傭關係法律意見——包括個人資料私隱責任及歧視投訴處理。",
+    "overview": "大多數僱傭問題愈早處理愈易化解。我們協助僱主及僱員釐清僱傭合約及《僱傭條例》下的權利與義務，在雙方立場僵化前尋求務實出路。\n\n如爭議無可避免，我們就解僱糾紛、欠薪及法定權益追討、離職限制條款、歧視投訴及個人資料處理提供全面法律意見。",
+    "matters": [
+      "僱傭合約及員工守則",
+      "終止僱傭及解僱糾紛",
+      "協助準備勞資審裁處申索文件",
+      "離職後限制條款（競業禁止）",
+      "平等機會及歧視投訴",
+      "個人資料私隱及查閱資料要求"
+    ],
+    "faqs": [
+      {
+        "q": "律師可以代表我出席勞資審裁處聆訊嗎？",
+        "a": "不可以——勞資審裁處規定雙方須親自應訊。我們可就您的申索提供策略意見及協助整理文件；若案件移交或上訴至法院，則可由本所代表出庭。"
+      },
+      {
+        "q": "處理勞資或歧視投訴需要多快採取行動？",
+        "a": "部分僱傭及歧視申索設有較短的法定時限。建議於解僱或事件發生後盡快徵詢意見，以便在證據及記憶清晰時妥善應對。"
+      }
+    ],
+    "cta": {
+      "heading": "正面對職場或勞資問題？",
+      "text": "在事態升級前歡迎與我們商討您的法律立場。"
+    }
+  },
+  "sc": {
+    "title": "雇佣、私隐及歧视",
+    "summary": "雇佣合约及劳资纠纷、个人资料私隐及反歧视相关法律事务。",
+    "lede": "涵盖由入职至离职的雇佣关系法律意见——包括个人资料私隐责任及歧视投诉处理。",
+    "overview": "大多数雇佣问题愈早处理愈易化解。我们协助雇主及雇员厘清雇佣合约及《雇佣条例》下的权利与义务，在双方立场僵化前寻求务实出路。\n\n如争议无可避免，我们就解雇纠纷、欠薪及法定权益追讨、离职限制条款、歧视投诉及个人资料处理提供全面法律意见。",
+    "matters": [
+      "雇佣合约及员工守则",
+      "终止雇佣及解雇纠纷",
+      "协助准备劳资审裁处申索文件",
+      "离职后限制条款（竞业禁止）",
+      "平等机会及歧视投诉",
+      "个人资料私隐及查阅资料要求"
+    ],
+    "faqs": [
+      {
+        "q": "律师可以代表我出席劳资审裁处聆讯吗？",
+        "a": "不可以——劳资审裁处规定双方须亲自应讯。我们可就您的申索提供策略意见及协助整理文件；若案件移交或上诉至法院，则可由本所代表出庭。"
+      },
+      {
+        "q": "处理劳资或歧视投诉需要多快采取行动？",
+        "a": "部分雇佣及歧视申索设有较短的法定时限。建议于解雇或事件发生后尽快征询意见，以便在证据及记忆清晰时妥善应对。"
+      }
+    ],
+    "cta": {
+      "heading": "正面对职场或劳资问题？",
+      "text": "在事态升级前欢迎与我们商讨您的法律立场。"
+    }
+  }
+}

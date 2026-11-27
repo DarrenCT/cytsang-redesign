@@ -1,0 +1,33 @@
+{
+  "name": "Ms. Kam Ho Ting Tiffany",
+  "role": "Associate",
+  "active": true,
+  "featuredOnHome": false,
+  "group": "team",
+  "order": 5,
+  "photo": "",
+  "initial": "K",
+  "summary": "",
+  "practice": "",
+  "academic": [],
+  "admissions": [],
+  "qualifications": [],
+  "tc": {
+    "name": "甘皓婷律師",
+    "role": "律師",
+    "summary": "",
+    "practice": "",
+    "academic": [],
+    "admissions": [],
+    "qualifications": []
+  },
+  "sc": {
+    "name": "甘皓婷律师",
+    "role": "律师",
+    "summary": "",
+    "practice": "",
+    "academic": [],
+    "admissions": [],
+    "qualifications": []
+  }
+}

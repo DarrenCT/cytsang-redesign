@@ -1,0 +1,18 @@
+---
+import PracticeDetailView from '../../../views/PracticeDetailView.astro';
+import { getPracticeAreas, type LocalizedPractice } from '../../../data/practice';
+
+export async function getStaticPaths() {
+  const areas = await getPracticeAreas('tc');
+  return areas.map((entry) => ({ params: { slug: entry.id }, props: { entry, areas } }));
+}
+
+interface Props {
+  entry: LocalizedPractice;
+  areas: LocalizedPractice[];
+}
+
+const { entry, areas } = Astro.props;
+---
+
+<PracticeDetailView locale="tc" entry={entry} areas={areas} />

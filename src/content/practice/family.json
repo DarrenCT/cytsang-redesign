@@ -1,0 +1,97 @@
+{
+  "title": "Family & Matrimonial",
+  "order": 3,
+  "icon": "family",
+  "kind": "contentious",
+  "featured": true,
+  "summary": "Matrimonial proceedings, children matters, and related financial disputes.",
+  "lede": "Calm, discreet guidance through separation and divorce, arrangements for children, and the financial questions that follow.",
+  "overview": "Family disputes are personal before they are legal. We aim to resolve them with as little conflict as the circumstances allow — through negotiation and mediation where possible, and firm representation in court where it is needed.\n\nWe advise on the full course of matrimonial proceedings, from the decision to separate through to final orders on children and finances, and we keep you informed of likely cost at each step.",
+  "matters": [
+    "Divorce & judicial separation",
+    "Custody, care & access arrangements",
+    "Maintenance for spouses & children",
+    "Division of matrimonial assets",
+    "Pre- and post-nuptial agreements",
+    "Separation agreements"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/wills-probate.json",
+    "src/content/practice/trust.json",
+    "src/content/practice/conveyancing.json",
+    "src/content/practice/civil-celebrant.json"
+  ],
+  "faqs": [
+    {
+      "q": "Do we have to go to court to divorce?",
+      "a": "A divorce in Hong Kong is granted by the Family Court, but where both spouses agree, much of the process is dealt with on paper. Arrangements for children and finances can often be settled by agreement or mediation rather than at a contested hearing."
+    },
+    {
+      "q": "How are children and finances dealt with?",
+      "a": "The court's first concern is the welfare of the children, and it looks at each family's circumstances when dividing assets and setting maintenance. We explain the likely range of outcomes early, so you can make decisions with a clear picture."
+    }
+  ],
+  "cta": {
+    "heading": "Going through a separation?",
+    "text": "Speak with us in confidence about where you stand and what your options are."
+  },
+  "tc": {
+    "title": "家事及婚姻程序",
+    "summary": "離婚及分居程序、子女管養安排及相關婚姻財務糾紛。",
+    "lede": "以冷靜、保密的方式陪伴您處理分居及離婚、子女安排與相關財務問題。",
+    "overview": "家事爭議往往關乎最親密的家庭關係。我們致力在情況許可下盡量減少對立——優先透過協商及調解解決問題，並在有需要時於家事法庭堅定維護您的權益。\n\n我們就婚姻訴訟全程提供意見，由考慮分居起至子女管養及財產分配的最終命令，並於每個階段清晰交代預計開支。",
+    "matters": [
+      "離婚及司法分居",
+      "子女管養、照顧及探視安排",
+      "配偶及子女贍養費",
+      "婚姻財產分配",
+      "婚前及婚後協議",
+      "分居協議"
+    ],
+    "faqs": [
+      {
+        "q": "在香港辦理離婚是否一定要出庭？",
+        "a": "香港的離婚判令須由家事法庭頒布，但如雙方達成共識，大部分程序可透過書面方式處理。子女及財務安排亦常可藉協議或調解解決，未必需要經過抗辯聆訊。"
+      },
+      {
+        "q": "法庭會如何處理子女及財務分配？",
+        "a": "法庭以子女的福祉為首要考量，並在分配財產及釐定贍養費時審視個別家庭的實際情況。我們會及早向您說明可能的結果範圍，協助您作出清晰決定。"
+      }
+    ],
+    "cta": {
+      "heading": "正面對分居或婚姻問題？",
+      "text": "歡迎保密諮詢，了解您的法律權益與可行選擇。"
+    }
+  },
+  "sc": {
+    "title": "家事及婚姻程序",
+    "summary": "离婚及分居程序、子女抚养安排及相关婚姻财务纠纷。",
+    "lede": "以冷静、保密的方式陪伴您处理分居及离婚、子女安排与相关财务问题。",
+    "overview": "家事争议往往关乎最亲密的家庭关系。我们致力在情况许可下尽量减少对立——优先通过协商及调解解决问题，并在有需要时于家事法庭坚定维护您的权益。\n\n我们就婚姻诉讼全程提供意见，由考虑分居起至子女抚养及财产分配的最终命令，并于每个阶段清晰交代预计开支。",
+    "matters": [
+      "离婚及司法分居",
+      "子女抚养、照顾及探视安排",
+      "配偶及子女赡养费",
+      "婚姻财产分配",
+      "婚前及婚后协议",
+      "分居协议"
+    ],
+    "faqs": [
+      {
+        "q": "在香港办理离婚是否一定要出庭？",
+        "a": "香港的离婚判令须由家事法庭颁布，但如双方达成共识，大部分程序可通过书面方式处理。子女及财务安排亦常可借协议或调解解决，未必需要经过抗辩聆讯。"
+      },
+      {
+        "q": "法庭会如何处理子女及财务分配？",
+        "a": "法庭以子女的福祉为首要考量，并在分配财产及厘定赡养费时审视个别家庭的实际情况。我们会及早向您说明可能的结果范围，协助您作出清晰决定。"
+      }
+    ],
+    "cta": {
+      "heading": "正面对分居或婚姻问题？",
+      "text": "欢迎保密咨询，了解您的法律权益与可行选择。"
+    }
+  }
+}

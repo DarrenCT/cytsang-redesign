@@ -1,0 +1,20 @@
+# Legacy PHP URL redirects for Cloudflare Pages / Netlify production cutover.
+# Preserves bookmarks, Law Society directory links, and search engine rankings.
+
+/nindex.php           /about/               301
+/people.php           /people/              301
+/practice.php         /practice/            301
+/contactus.php        /contact/             301
+/links.php            /about/#links         301
+
+/tc/nindex.php        /tc/about/            301
+/tc/people.php        /tc/people/           301
+/tc/practice.php      /tc/practice/         301
+/tc/contactus.php     /tc/contact/          301
+/tc/links.php         /tc/about/#links      301
+
+/sc/nindex.php        /sc/about/            301
+/sc/people.php        /sc/people/           301
+/sc/practice.php      /sc/practice/         301
+/sc/contactus.php     /sc/contact/          301
+/sc/links.php         /sc/about/#links      301

@@ -1,0 +1,57 @@
+{
+  "name": "Ms. Kwan Yuen Yee Christina",
+  "role": "Senior Associate",
+  "active": true,
+  "featuredOnHome": true,
+  "group": "leadership",
+  "order": 2,
+  "photo": "",
+  "initial": "K",
+  "summary": "Admitted in Hong Kong (1995) and the United Kingdom (1997). LLM, University of London. Focus on contentious and non-contentious intellectual property, probate, and conveyancing.",
+  "practice": "Ms. Kwan’s practice centres on contentious and non-contentious intellectual property. She also advises on probate, litigation, commercial matters, and conveyancing.",
+  "academic": [
+    "BA, University of Western Ontario, 1987",
+    "LLB (Hons), The University of Hong Kong, 1992",
+    "PCLL, The University of Hong Kong, 1993",
+    "LLM, University of London, 2005"
+  ],
+  "admissions": [
+    "Hong Kong, 21 October 1995",
+    "United Kingdom, 15 August 1997"
+  ],
+  "qualifications": [],
+  "tc": {
+    "name": "關婉儀律師",
+    "role": "高級律師",
+    "summary": "分別於1995年及1997年獲香港及英國認許為執業律師，倫敦大學法學碩士。專長訴訟及非訴訟知識產權、遺產承辦及房地產事務。",
+    "practice": "關婉儀律師的執業重心為訴訟及非訴訟知識產權事務，同時亦處理遺產承辦、各類訴訟、商業法律及房地產買賣事務。",
+    "academic": [
+      "西安大略大學文學士（1987年）",
+      "香港大學榮譽法學士（1992年）",
+      "香港大學法學專業證書（1993年）",
+      "倫敦大學法學碩士（2005年）"
+    ],
+    "admissions": [
+      "香港執業律師（1995年10月21日）",
+      "英國執業律師（1997年8月15日）"
+    ],
+    "qualifications": []
+  },
+  "sc": {
+    "name": "关婉仪律师",
+    "role": "高级律师",
+    "summary": "分别于1995年及1997年获香港及英国认许为执业律师，伦敦大学法学硕士。专长诉讼及非诉讼知识产权、遗产承办及房地产事务。",
+    "practice": "关婉仪律师的执业重心为诉讼及非诉讼知识产权事务，同时亦处理遗产承办、各类诉讼、商业法律及房地产买卖事务。",
+    "academic": [
+      "西安大略大学文学士（1987年）",
+      "香港大学荣誉法学士（1992年）",
+      "香港大学法学专业证书（1993年）",
+      "伦敦大学法学硕士（2005年）"
+    ],
+    "admissions": [
+      "香港执业律师（1995年10月21日）",
+      "英国执业律师（1997年8月15日）"
+    ],
+    "qualifications": []
+  }
+}

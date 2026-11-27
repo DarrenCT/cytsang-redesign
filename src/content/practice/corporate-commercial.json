@@ -1,0 +1,98 @@
+{
+  "title": "Corporate & Commercial",
+  "order": 2,
+  "icon": "briefcase",
+  "kind": "advisory",
+  "featured": true,
+  "summary": "Joint ventures, restructuring, commercial agreements, loan and IP documentation.",
+  "lede": "Practical commercial advice for businesses operating in and through Hong Kong — from joint ventures and restructuring to the agreements that keep a company running.",
+  "overview": "Good commercial documents prevent disputes before they start. We draft and negotiate agreements with an eye on how they will hold up if they are ever tested — a perspective that comes from a practice with litigation at its core.\n\nWe act for PRC state-owned enterprises, multinational corporations, and leading corporations on non-contentious matters, giving direct, commercially minded advice rather than a list of legal caveats.",
+  "matters": [
+    "Joint ventures & shareholders' agreements",
+    "Corporate restructuring",
+    "Commercial agreements",
+    "Loan & security documentation",
+    "IP licensing & assignment",
+    "Sale & purchase of businesses"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json",
+    "src/content/people/kwan.json"
+  ],
+  "related": [
+    "src/content/practice/civil-litigation.json",
+    "src/content/practice/intellectual-property.json",
+    "src/content/practice/insolvency.json",
+    "src/content/practice/employment.json"
+  ],
+  "faqs": [
+    {
+      "q": "When should we involve a solicitor in a commercial deal?",
+      "a": "Ideally before heads of terms are signed. Early advice on structure and key terms is usually quicker and cheaper than renegotiating a document the other side already regards as agreed."
+    },
+    {
+      "q": "Can you work in Chinese as well as English?",
+      "a": "Yes. We advise in English, Cantonese, and Mandarin, and can prepare documents in English and Chinese."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a transaction?",
+    "text": "Talk to us early. We'll help you structure it properly and document it clearly."
+  },
+  "tc": {
+    "title": "公司及商業",
+    "summary": "合資企業、企業重組、商業合約、貸款及知識產權文件。",
+    "lede": "為在香港及透過香港營運的企業提供務實商業法律意見——由合資企業、公司重組以至日常商業合約。",
+    "overview": "嚴謹清晰的商業文件能防患於未然。憑藉本所深厚的訴訟實戰經驗，我們在草擬及談判商業合約時，特別著眼於條款在面對爭議時是否經得起考驗。\n\n我們為中國國有企業、跨國企業及知名商業機構處理非訴訟商業事務，致力提供直接、切合商業運作的實用建議，而非流於紙上談兵的法律條文堆砌。",
+    "matters": [
+      "合資企業及股東協議",
+      "公司重組",
+      "各類商業合約",
+      "貸款及抵押文件",
+      "知識產權特許及轉讓協議",
+      "業務及股權買賣"
+    ],
+    "faqs": [
+      {
+        "q": "我們應在商業交易的哪個階段諮詢律師？",
+        "a": "最理想是在簽署條款清單（Heads of Terms）之前。及早就交易架構及核心條款徵詢意見，通常較事後重新談判對方已視為落實的文件更省時省錢。"
+      },
+      {
+        "q": "你們能以中文及英文處理商業文件嗎？",
+        "a": "可以。我們以英語、粵語及普通話提供諮詢服務，並可草擬英文、中文或中英雙語商業合約。"
+      }
+    ],
+    "cta": {
+      "heading": "正在籌劃商業交易？",
+      "text": "歡迎及早與我們商討，協助您妥善設計架構並擬備清晰文件。"
+    }
+  },
+  "sc": {
+    "title": "公司及商业",
+    "summary": "合资企业、企业重组、商业合约、贷款及知识产权文件。",
+    "lede": "为在香港及通过香港运营的企业提供务实商业法律意见——由合资企业、公司重组以至日常商业合约。",
+    "overview": "严谨清晰的商业文件能防患于未然。凭借本所深厚的诉讼实战经验，我们在草拟及谈判商业合约时，特别着眼于条款在面对争议时是否经得起考验。\n\n我们为中国国有企业、跨国企业及知名商业机构处理非诉讼商业事务，致力提供直接、切合商业运作的实用建议，而非流于纸上谈兵的法律条文堆砌。",
+    "matters": [
+      "合资企业及股东协议",
+      "公司重组",
+      "各类商业合约",
+      "贷款及抵押文件",
+      "知识产权许可及转让协议",
+      "业务及股权买卖"
+    ],
+    "faqs": [
+      {
+        "q": "我们应在商业交易的哪个阶段咨询律师？",
+        "a": "最理想是在签署条款清单（Heads of Terms）之前。及早就交易架构及核心条款征询意见，通常较事后重新谈判对方已视为落实的文件更省时省钱。"
+      },
+      {
+        "q": "你们能以中文及英文处理商业文件吗？",
+        "a": "可以。我们以英语、粤语及普通话提供咨询服务，并可草拟英文、中文或中英双语商业合约。"
+      }
+    ],
+    "cta": {
+      "heading": "正在筹划商业交易？",
+      "text": "欢迎及早与我们商讨，协助您妥善设计架构并拟备清晰文件。"
+    }
+  }
+}

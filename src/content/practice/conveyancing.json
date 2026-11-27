@@ -1,0 +1,97 @@
+{
+  "title": "Conveyancing & Property",
+  "order": 9,
+  "icon": "house",
+  "kind": "advisory",
+  "featured": false,
+  "summary": "Sale and purchase, mortgages, and tenancies for Hong Kong property.",
+  "lede": "Buying, selling, mortgaging, and leasing property in Hong Kong — handled carefully from provisional agreement to completion.",
+  "overview": "A property transaction is, for most people, the largest they will ever make. Our role is to make sure the title is sound, the documents say what you agreed, and completion happens on time.\n\nWe act for buyers, sellers, landlords, and tenants, and explain each step in plain terms — including the costs and duties payable — before you commit.",
+  "matters": [
+    "Sale & purchase of residential property",
+    "Commercial & industrial property",
+    "Mortgages & refinancing",
+    "Tenancy agreements",
+    "Transfers between family members",
+    "Title checks & requisitions"
+  ],
+  "contacts": [
+    "src/content/people/kwan.json"
+  ],
+  "related": [
+    "src/content/practice/wills-probate.json",
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/civil-litigation.json",
+    "src/content/practice/trust.json"
+  ],
+  "faqs": [
+    {
+      "q": "When should I instruct a solicitor?",
+      "a": "Ideally before you sign the provisional agreement. It is a binding contract, and terms agreed at that stage are difficult to change later."
+    },
+    {
+      "q": "How much stamp duty will I pay?",
+      "a": "It depends on the price, the type of property, and your circumstances, and the rates change from time to time. We confirm the figure at the outset so there are no surprises at completion."
+    }
+  ],
+  "cta": {
+    "heading": "Buying or selling property?",
+    "text": "Speak with us before you sign. We'll explain the process, the timetable, and the costs."
+  },
+  "tc": {
+    "title": "房地產事務",
+    "summary": "香港住宅、工商物業買賣、按揭轉按及租賃合約事務。",
+    "lede": "細心處理香港物業買賣、按揭及租賃事宜——由臨時買賣合約以至順利成交。",
+    "overview": "對大多數人而言，物業買賣是人生中金額最大的交易。我們的職責是確保業權清晰穩妥、合約條款準確反映您的意願，並按時順利完成交易。\n\n本所代表買家、賣家、業主及租客，於您簽署具約束力的文件前，清楚講解每個步驟、時間表及各項印花稅與開支。",
+    "matters": [
+      "住宅物業買賣",
+      "商業及工業物業交易",
+      "物業按揭及轉按",
+      "租賃協議及續租",
+      "家庭成員間物業轉讓",
+      "業權查核及業權質詢"
+    ],
+    "faqs": [
+      {
+        "q": "我應該在什麼時候委託律師處理物業買賣？",
+        "a": "最理想是在簽署臨時買賣合約之前。臨時合約具法律約束力，一旦簽署便難以更改條款。"
+      },
+      {
+        "q": "我需要繳付多少印花稅？",
+        "a": "印花稅金額視乎樓價、物業類別及您的個人情況而定，稅率亦可能隨政策調整。我們會於交易之初為您核實應繳金額，避免成交時出現意外開支。"
+      }
+    ],
+    "cta": {
+      "heading": "計劃買賣或租賃物業？",
+      "text": "簽約前歡迎先與我們聯絡，了解流程、時間表及預計費用。"
+    }
+  },
+  "sc": {
+    "title": "房地产事务",
+    "summary": "香港住宅、工商物业买卖、按揭转按及租赁合约事务。",
+    "lede": "细心处理香港物业买卖、按揭及租赁事宜——由临时买卖合约以至顺利成交。",
+    "overview": "对大多数人而言，物业买卖是人生中金额最大的交易。我们的职责是确保业权清晰稳妥、合约条款准确反映您的意愿，并按时顺利完成交易。\n\n本所代表买家、卖家、业主及租客，于您签署具约束力的文件前，清楚讲解每个步骤、时间表及各项印花税与开支。",
+    "matters": [
+      "住宅物业买卖",
+      "商业及工业物业交易",
+      "物业按揭及转按",
+      "租赁协议及续租",
+      "家庭成员间物业转让",
+      "业权查核及业权质询"
+    ],
+    "faqs": [
+      {
+        "q": "我应该在什么时候委托律师处理物业买卖？",
+        "a": "最理想是在签署临时买卖合约之前。临时合约具法律约束力，一旦签署便难以更改条款。"
+      },
+      {
+        "q": "我需要缴付多少印花税？",
+        "a": "印花税金额视乎楼价、物业类别及您的个人情况而定，税率亦可能随政策调整。我们会于交易之初为您核实应缴金额，避免成交时出现意外开支。"
+      }
+    ],
+    "cta": {
+      "heading": "计划买卖或租赁物业？",
+      "text": "签约前欢迎先与我们联络，了解流程、时间表及预计费用。"
+    }
+  }
+}

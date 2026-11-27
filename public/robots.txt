@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cytsang.com/sitemap-index.xml

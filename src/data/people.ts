@@ -1,62 +1,75 @@
-// Team. Source of truth: docs/content-inventory.md (People page).
-// Three members are listed on the current site by name only — bios and photos are a known content gap.
+import { getCollection } from 'astro:content';
+import type { Locale } from '../i18n/ui';
+import { computeInitial, normalizeRefId, pickList, pickText, url } from '../i18n/utils';
 
-export interface Person {
+export interface LocalizedPerson {
   id: string;
   name: string;
-  nameZh: string;
+  secondaryName: string;
+  secondaryLang: string;
   role: string;
+  group: 'leadership' | 'team';
+  order: number;
+  featuredOnHome: boolean;
+  photo: string | null;
   initial: string;
-  /** Short bio used on cards. */
-  summary?: string;
-  academic?: string[];
-  admissions?: string[];
-  qualifications?: string[];
-  practice?: string;
+  summary: string;
+  practice: string;
+  academic: string[];
+  admissions: string[];
+  qualifications: string[];
 }
 
-export const people: Person[] = [
-  {
-    id: 'tsang',
-    name: 'Mr. Tsang Chung Yu',
-    nameZh: '曾重瑜律師',
-    role: 'Principal',
-    initial: 'T',
-    summary:
-      'Admitted in Hong Kong (1995). LLM, University of London. China-Appointed Attesting Officer, Notary Public, and Civil Celebrant of Marriages. Broad litigation and advisory practice.',
-    academic: [
-      'BSocSc (Hons), The Chinese University of Hong Kong, 1987',
-      'LLB (Hons), University of London, 1992',
-      'PCLL, The University of Hong Kong, 1993',
-      'LLM (Merit), University of London, 2003',
-    ],
-    admissions: ['Hong Kong, 1995'],
-    qualifications: ['China-Appointed Attesting Officer', 'Notary Public', 'Civil Celebrant of Marriages'],
-    practice:
-      'Mr. Tsang founded the firm in 2007. His litigation practice spans commercial disputes, matrimonial matters, personal injury and employees’ compensation, employment, insurance claims, contentious probate, construction and arbitration, intellectual property, landlord and tenant, land disputes, sale of goods, bankruptcy and winding up, and criminal matters. He also handles commercial and probate work, and provides attesting and notarial services.',
-  },
-  {
-    id: 'kwan',
-    name: 'Ms. Christina Kwan',
-    nameZh: '關婉儀律師',
-    role: 'Senior Associate',
-    initial: 'K',
-    summary:
-      'Admitted in Hong Kong (1995) and the United Kingdom (1997). LLM, University of London. Focus on contentious and non-contentious intellectual property, probate, and conveyancing.',
-    academic: [
-      'BA, University of Western Ontario, 1987',
-      'LLB (Hons), The University of Hong Kong, 1992',
-      'PCLL, The University of Hong Kong, 1993',
-      'LLM, University of London, 2005',
-    ],
-    admissions: ['Hong Kong, 1995', 'United Kingdom, 1997'],
-    practice:
-      'Ms. Kwan’s practice centres on contentious and non-contentious intellectual property. She also advises on probate, litigation, commercial matters, and conveyancing.',
-  },
-  { id: 'chan', name: 'Ms. Chan Wai Ling', nameZh: '陳維寧律師', role: 'Consultant', initial: 'C' },
-  { id: 'lee', name: 'Ms. Lee Pik Kuen Anne', nameZh: '李碧娟律師', role: 'Consultant', initial: 'L' },
-  { id: 'kam', name: 'Ms. Kam Ho Ting Tiffany', nameZh: '甘皓婷律師', role: 'Associate', initial: 'K' },
-];
+/** Load all active people in display order, resolved for the requested locale. */
+export async function getPeople(locale: Locale): Promise<LocalizedPerson[]> {
+  const entries = await getCollection('people');
+  return entries
+    .filter((entry) => entry.data.active !== false)
+    .sort((a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name))
+    .map((entry) => {
+      const d = entry.data;
+      const photoPath = d.photo && d.photo.trim() ? url(d.photo.trim()) : null;
+      const name = pickText(locale, d.name, d.tc?.name, d.sc?.name);
+      const secondaryName =
+        locale === 'en' ? pickText('tc', d.name, d.tc?.name, d.sc?.name) : d.name;
+      const secondaryLang = locale === 'en' ? 'zh-Hant' : 'en';
 
-export const featuredPeople = people.filter((p) => p.summary);
-export const getPerson = (id: string) => people.find((p) => p.id === id);
+      return {
+        id: entry.id,
+        name,
+        secondaryName: secondaryName !== name ? secondaryName : '',
+        secondaryLang,
+        role: pickText(locale, d.role, d.tc?.role, d.sc?.role),
+        group: d.group,
+        order: d.order,
+        featuredOnHome: d.featuredOnHome,
+        photo: photoPath,
+        initial: computeInitial(d.name, d.initial),
+        summary: pickText(locale, d.summary, d.tc?.summary, d.sc?.summary),
+        practice: pickText(locale, d.practice, d.tc?.practice, d.sc?.practice),
+        academic: pickList(locale, d.academic, d.tc?.academic, d.sc?.academic),
+        admissions: pickList(locale, d.admissions, d.tc?.admissions, d.sc?.admissions),
+        qualifications: pickList(locale, d.qualifications, d.tc?.qualifications, d.sc?.qualifications),
+      };
+    });
+}
+
+export async function getFeaturedPeople(locale: Locale): Promise<LocalizedPerson[]> {
+  const all = await getPeople(locale);
+  const flagged = all.filter((p) => p.featuredOnHome);
+  return flagged.length > 0 ? flagged : all.slice(0, 2);
+}
+
+/** Safely resolve Pages CMS contact references — never throws if a lawyer was deactivated or removed. */
+export function resolvePeopleRefs(refs: string[], activePeople: LocalizedPerson[]): LocalizedPerson[] {
+  const byId = new Map(activePeople.map((p) => [p.id, p]));
+  const result: LocalizedPerson[] = [];
+  for (const ref of refs) {
+    const id = normalizeRefId(ref);
+    const match = byId.get(id);
+    if (match && !result.some((p) => p.id === match.id)) {
+      result.push(match);
+    }
+  }
+  return result;
+}

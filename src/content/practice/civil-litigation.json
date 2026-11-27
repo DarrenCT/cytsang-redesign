@@ -1,0 +1,122 @@
+{
+  "title": "Civil Litigation & Dispute Resolution",
+  "order": 1,
+  "icon": "scales",
+  "kind": "contentious",
+  "featured": true,
+  "summary": "Complex commercial disputes, construction, arbitration, and contentious probate.",
+  "lede": "Pragmatic representation in Hong Kong's courts and tribunals — from complex commercial disputes to construction, arbitration, and contentious probate.",
+  "overview": "Disputes are costly, distracting, and rarely straightforward. Our litigators focus on the outcome that matters to you — whether that is a negotiated settlement, a favourable judgment, or a swift resolution that lets you move on.\n\nWe act for PRC state-owned enterprises, multinational corporations, and individuals, bringing the same care to a high-value commercial claim as to a personal matter. At every stage we give you a clear, honest view of where you stand and what each option is likely to cost.",
+  "matters": [
+    "Complex commercial disputes",
+    "Construction disputes & arbitration",
+    "Contentious probate",
+    "Shareholder & partnership disputes",
+    "Insurance claims",
+    "Landlord & tenant disputes",
+    "Sale of goods disputes",
+    "Debt recovery, bankruptcy & winding up",
+    "Land-related disputes",
+    "Employment disputes"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json",
+    "src/content/people/kwan.json"
+  ],
+  "related": [
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/insolvency.json",
+    "src/content/practice/employment.json",
+    "src/content/practice/intellectual-property.json"
+  ],
+  "faqs": [
+    {
+      "q": "How long does a civil claim take in Hong Kong?",
+      "a": "It depends on complexity and whether the matter settles. Many disputes resolve before trial; we give you a realistic timeline at the outset and update it as the case develops."
+    },
+    {
+      "q": "Will my dispute go to trial?",
+      "a": "Most do not. We actively explore mediation and settlement, which are often faster and less costly, and reserve trial for when it is the right path."
+    },
+    {
+      "q": "Can you act in both English and Chinese proceedings?",
+      "a": "Yes. We advise and appear in matters conducted in English, Cantonese, and Mandarin, and prepare documents in all three."
+    }
+  ],
+  "cta": {
+    "heading": "Have a dispute on your hands?",
+    "text": "Speak with our litigation team for a clear, practical view of your options."
+  },
+  "tc": {
+    "title": "民事訴訟及調解爭議",
+    "summary": "複雜商業爭議、建築及仲裁、遺產訴訟及其他各類民事糾紛。",
+    "lede": "於香港各級法院及審裁處提供務實代表服務——涵蓋複雜商業爭議、建築及仲裁、以至遺產訴訟。",
+    "overview": "法律爭議往往耗時費力且情況複雜。本所訴訟團隊以客戶最重視的結果為核心——無論是透過談判達成和解、爭取有利判決，抑或迅速解決糾紛，讓您早日重回正軌。\n\n我們代表中國國有企業、跨國企業及個人客戶，對大額商業索償與個人糾紛均投放同等專業與細心。於案件的每個階段，我們均會坦誠分析您的勝算及各項方案的預計費用。",
+    "matters": [
+      "複雜商業爭議",
+      "建築糾紛及仲裁",
+      "遺產訴訟",
+      "股東及合夥人糾紛",
+      "保險索償",
+      "業主與租客糾紛",
+      "貨物買賣爭議",
+      "追討債項、破產及清盤",
+      "土地及物業爭議",
+      "僱傭糾紛"
+    ],
+    "faqs": [
+      {
+        "q": "在香港進行民事訴訟一般需要多長時間？",
+        "a": "視乎案件複雜程度及雙方能否達成和解而定。不少爭議於開審前便能解決；我們會在初步評估時提供切合實際的時間表，並隨案件進展適時更新。"
+      },
+      {
+        "q": "我的爭議是否一定要上庭審訊？",
+        "a": "大多數案件毋須開審。我們會積極探討調解及和解方案，通常較快且更具成本效益；唯有在審訊最符合您的利益時，我們才建議進入審訊程序。"
+      },
+      {
+        "q": "你們能否處理中文及英文訴訟程序？",
+        "a": "可以。我們能以英語、粵語及普通話提供法律意見及出庭，並擬備中英文訴訟文件。"
+      }
+    ],
+    "cta": {
+      "heading": "正面對法律爭議？",
+      "text": "歡迎與本所訴訟團隊聯絡，獲取清晰務實的方案評估。"
+    }
+  },
+  "sc": {
+    "title": "民事诉讼及调解争议",
+    "summary": "复杂商业争议、建筑及仲裁、遗产诉讼及其他各类民事纠纷。",
+    "lede": "于香港各级法院及审裁处提供务实代表服务——涵盖复杂商业争议、建筑及仲裁、以至遗产诉讼。",
+    "overview": "法律争议往往耗时费力且情况复杂。本所诉讼团队以客户最重视的结果为核心——无论是通过谈判达成和解、争取有利判决，抑或迅速解决纠纷，让您早日重回正轨。\n\n我们代表中国国有企业、跨国企业及个人客户，对大额商业索赔与个人纠纷均投放同等专业与细心。于案件的每个阶段，我们均会坦诚分析您的胜算及各项方案的预计费用。",
+    "matters": [
+      "复杂商业争议",
+      "建筑纠纷及仲裁",
+      "遗产诉讼",
+      "股东及合伙人纠纷",
+      "保险索赔",
+      "业主与租客纠纷",
+      "货物买卖争议",
+      "追讨债项、破产及清盘",
+      "土地及物业争议",
+      "雇佣纠纷"
+    ],
+    "faqs": [
+      {
+        "q": "在香港进行民事诉讼一般需要多长时间？",
+        "a": "视乎案件复杂程度及双方能否达成和解而定。不少争议于开审前便能解决；我们会在初步评估时提供切合实际的时间表，并随案件进展适时更新。"
+      },
+      {
+        "q": "我的争议是否一定要上庭审讯？",
+        "a": "大多数案件无须开审。我们会积极探讨调解及和解方案，通常较快且更具成本效益；唯有在审讯最符合您的利益时，我们才建议进入审讯程序。"
+      },
+      {
+        "q": "你们能否处理中文及英文诉讼程序？",
+        "a": "可以。我们能以英语、粤语及普通话提供法律意见及出庭，并拟备中英文诉讼文件。"
+      }
+    ],
+    "cta": {
+      "heading": "正面对法律争议？",
+      "text": "欢迎与本所诉讼团队联络，获取清晰务实的方案评估。"
+    }
+  }
+}

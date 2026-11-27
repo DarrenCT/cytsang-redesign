@@ -1,23 +1,25 @@
 ---
-import { url } from '../data/site';
+import { ui, type Locale } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
 
 interface Props {
+  locale?: Locale;
   heading?: string;
   text?: string;
 }
 
-const {
-  heading = 'Facing a dispute, or planning ahead?',
-  text = "Speak with our team about your matter. We'll give you a clear, practical view of where you stand and what comes next.",
-} = Astro.props;
+const { locale = 'en', heading, text } = Astro.props;
+const t = ui[locale];
+const finalHeading = heading || t.ctaDefaultHeading;
+const finalText = text || t.ctaDefaultText;
 ---
 
 <section class="band">
   <div class="wrap">
     <div>
-      <h2>{heading}</h2>
-      <p>{text}</p>
+      <h2>{finalHeading}</h2>
+      <p>{finalText}</p>
     </div>
-    <a href={url('/contact/')} class="btn light">Request a Consultation</a>
+    <a href={localePath('/contact/', locale)} class="btn light">{t.ctaBtn}</a>
   </div>
 </section>

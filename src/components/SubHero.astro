@@ -1,7 +1,9 @@
 ---
-import { url } from '../data/site';
+import { ui, type Locale } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
 
 interface Props {
+  locale?: Locale;
   eyebrow: string;
   title: string;
   lede?: string;
@@ -9,17 +11,18 @@ interface Props {
   crumbs?: { label: string; path?: string }[];
 }
 
-const { eyebrow, title, lede, crumbs = [] } = Astro.props;
+const { locale = 'en', eyebrow, title, lede, crumbs = [] } = Astro.props;
+const t = ui[locale];
 ---
 
 <section class="subhero">
   <div class="wrap">
     <nav class="crumb" aria-label="Breadcrumb">
-      <a href={url('/')}>Home</a>
+      <a href={localePath('/', locale)}>{t.home}</a>
       {crumbs.map((c) => (
         <>
           <span class="sep">/</span>
-          {c.path ? <a href={url(c.path)}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
+          {c.path ? <a href={localePath(c.path, locale)}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
         </>
       ))}
     </nav>

@@ -1,36 +1,82 @@
 ---
-import { nav, url } from '../data/site';
+import { getFirmSubName, getNav } from '../data/site';
+import { localeLabels, locales, ui, type Locale } from '../i18n/ui';
+import { localePath, switchLocaleUrl } from '../i18n/utils';
 
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const t = ui[locale];
+const nav = getNav(locale);
 const current = Astro.url.pathname;
-const isActive = (path: string) => current.startsWith(url(path));
+const isActive = (path: string) => current.startsWith(localePath(path, locale));
+const zhBrand = getFirmSubName(locale);
 ---
 
 <header class="site-header" data-header>
   <div class="wrap bar">
-    <a class="brand" href={url('/')} aria-label="C.Y. Tsang & Co. — home">
+    <a class="brand" href={localePath('/', locale)} aria-label={t.brandAria}>
       <span class="en">C.Y. <b>Tsang</b> &amp; Co.</span>
-      <span class="zh">曾重瑜律師事務所</span>
+      <span class="zh" lang={locale === 'sc' ? 'zh-Hans' : 'zh-Hant'}>{zhBrand}</span>
     </a>
-    <nav class="main" aria-label="Main">
+    <nav class="main" aria-label={t.navMain}>
       {nav.map((item) => (
-        <a href={url(item.path)} class:list={{ active: isActive(item.path) }} aria-current={isActive(item.path) ? 'page' : undefined}>
+        <a
+          href={localePath(item.path, locale)}
+          class:list={{ active: isActive(item.path) }}
+          aria-current={isActive(item.path) ? 'page' : undefined}
+        >
           {item.label}
         </a>
       ))}
     </nav>
     <div class="bar-end">
-      <div class="lang desk" aria-label="Language">
-        <b>EN</b><span class="sep">|</span><span class="soon" title="Traditional Chinese — coming soon">繁</span><span class="sep">|</span><span class="soon" title="Simplified Chinese — coming soon">简</span>
+      <div class="lang desk" aria-label={t.langLabel}>
+        {locales.map((loc, idx) => (
+          <>
+            {idx > 0 && <span class="sep">|</span>}
+            {loc === locale ? (
+              <b aria-current="true">{localeLabels[loc].short}</b>
+            ) : (
+              <a href={switchLocaleUrl(current, loc)} lang={loc === 'en' ? 'en' : loc === 'tc' ? 'zh-Hant' : 'zh-Hans'}>
+                {localeLabels[loc].short}
+              </a>
+            )}
+          </>
+        ))}
       </div>
-      <a href={url('/contact/')} class="btn">Request a Consultation</a>
-      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>&#9776;</button>
+      <a href={localePath('/contact/', locale)} class="btn">{t.ctaBtn}</a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label={t.menu}
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        data-menu-toggle
+      >&#9776;</button>
     </div>
   </div>
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+  <nav class="mobile-nav" id="mobile-nav" aria-label={t.navMobile}>
     {nav.map((item) => (
-      <a href={url(item.path)} class:list={{ active: isActive(item.path) }}>{item.label}</a>
+      <a href={localePath(item.path, locale)} class:list={{ active: isActive(item.path) }}>{item.label}</a>
     ))}
-    <div class="cta"><a href={url('/contact/')} class="btn block">Request a Consultation</a></div>
+    <div class="mobile-lang" aria-label={t.langLabel}>
+      {locales.map((loc, idx) => (
+        <>
+          {idx > 0 && <span class="sep">|</span>}
+          {loc === locale ? (
+            <b aria-current="true">{localeLabels[loc].name}</b>
+          ) : (
+            <a href={switchLocaleUrl(current, loc)} lang={loc === 'en' ? 'en' : loc === 'tc' ? 'zh-Hant' : 'zh-Hans'}>
+              {localeLabels[loc].name}
+            </a>
+          )}
+        </>
+      ))}
+    </div>
+    <div class="cta"><a href={localePath('/contact/', locale)} class="btn block">{t.ctaBtn}</a></div>
   </nav>
 </header>
 

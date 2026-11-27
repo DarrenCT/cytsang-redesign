@@ -1,0 +1,66 @@
+{
+  "name": "Mr. Tsang Chung Yu",
+  "role": "Principal",
+  "active": true,
+  "featuredOnHome": true,
+  "group": "leadership",
+  "order": 1,
+  "photo": "",
+  "initial": "T",
+  "summary": "Admitted in Hong Kong (1995). LLM, University of London. China-Appointed Attesting Officer, Notary Public, and Civil Celebrant of Marriages. Broad litigation and advisory practice.",
+  "practice": "Mr. Tsang founded the firm in 2007. His litigation practice spans commercial disputes, matrimonial matters, personal injury and employees’ compensation, employment, insurance claims, contentious probate, construction and arbitration, intellectual property, landlord and tenant, land disputes, sale of goods, bankruptcy and winding up, and criminal matters. He also handles commercial and probate work, and provides attesting and notarial services.",
+  "academic": [
+    "BSocSc (Hons), The Chinese University of Hong Kong, 1987",
+    "LLB (Hons), University of London, 1992",
+    "PCLL, The University of Hong Kong, 1993",
+    "LLM (Merit), University of London, 2003"
+  ],
+  "admissions": [
+    "Hong Kong, 30 September 1995"
+  ],
+  "qualifications": [
+    "China-Appointed Attesting Officer",
+    "Notary Public",
+    "Civil Celebrant of Marriages"
+  ],
+  "tc": {
+    "name": "曾重瑜律師",
+    "role": "主管律師",
+    "summary": "1995年於香港獲認許為執業律師，倫敦大學法學碩士。兼任中國委託公証人、國際公証人及婚姻監禮人，執業涵蓋各類訴訟及商業顧問事務。",
+    "practice": "曾重瑜律師於2007年創立本所。其訴訟業務廣泛，涵蓋商業爭議、婚姻及家事訴訟、人身傷亡及僱員賠償、僱傭糾紛、保險索償、遺產訴訟、建築及仲裁、知識產權、業主與租客糾紛、土地爭議、貨物買賣、破產及清盤，以及刑事訴訟；同時亦處理商業及遺產承辦事務，並提供中國公証及國際公証服務。",
+    "academic": [
+      "香港中文大學社會科學榮譽學士（1987年）",
+      "倫敦大學榮譽法學士（1992年）",
+      "香港大學法學專業證書（1993年）",
+      "倫敦大學優等法學碩士（2003年）"
+    ],
+    "admissions": [
+      "香港執業律師（1995年9月30日）"
+    ],
+    "qualifications": [
+      "中國委託公証人",
+      "國際公証人",
+      "婚姻監禮人"
+    ]
+  },
+  "sc": {
+    "name": "曾重瑜律师",
+    "role": "主管律师",
+    "summary": "1995年于香港获认许为执业律师，伦敦大学法学硕士。兼任中国委托公证人、国际公证人及婚姻监礼人，执业涵盖各类诉讼及商业顾问事务。",
+    "practice": "曾重瑜律师于2007年创立本所。其诉讼业务广泛，涵盖商业争议、婚姻及家事诉讼、人身伤亡及雇员赔偿、雇佣纠纷、保险索赔、遗产诉讼、建筑及仲裁、知识产权、业主与租客纠纷、土地争议、货物买卖、破产及清盘，以及刑事诉讼；同时亦处理商业及遗产承办事务，并提供中国公证及国际公证服务。",
+    "academic": [
+      "香港中文大学社会科学荣誉学士（1987年）",
+      "伦敦大学荣誉法学士（1992年）",
+      "香港大学法学专业证书（1993年）",
+      "伦敦大学优等法学硕士（2003年）"
+    ],
+    "admissions": [
+      "香港执业律师（1995年9月30日）"
+    ],
+    "qualifications": [
+      "中国委托公证人",
+      "国际公证人",
+      "婚姻监礼人"
+    ]
+  }
+}

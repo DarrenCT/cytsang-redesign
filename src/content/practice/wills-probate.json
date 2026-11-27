@@ -1,0 +1,98 @@
+{
+  "title": "Wills & Probate",
+  "order": 14,
+  "icon": "will",
+  "kind": "advisory",
+  "featured": false,
+  "summary": "Wills, grants of probate, and the administration of estates.",
+  "lede": "Clear wills, and steady guidance through the administration of an estate.",
+  "overview": "A properly drafted will spares your family uncertainty at a difficult time. We take the time to understand your circumstances and prepare a will that reflects what you actually want.\n\nWhen someone has died, we guide executors and family members through the application for a grant and the administration of the estate. Where an estate is disputed, our litigation team can act.",
+  "matters": [
+    "Drafting wills",
+    "Grants of probate",
+    "Letters of administration",
+    "Estate administration",
+    "Estates with overseas or Mainland assets",
+    "Enduring powers of attorney"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json",
+    "src/content/people/kwan.json"
+  ],
+  "related": [
+    "src/content/practice/trust.json",
+    "src/content/practice/china-attesting.json",
+    "src/content/practice/conveyancing.json",
+    "src/content/practice/civil-litigation.json"
+  ],
+  "faqs": [
+    {
+      "q": "What happens if someone dies without a will?",
+      "a": "The estate is distributed to relatives in a fixed order set by Hong Kong's intestacy rules, and the family must apply for letters of administration before the assets can be dealt with. A will lets you decide who inherits and who is in charge."
+    },
+    {
+      "q": "How long does probate take?",
+      "a": "A straightforward application is often completed within a few months of the papers being lodged. It takes longer where the Probate Registry raises queries or the estate includes assets outside Hong Kong."
+    }
+  ],
+  "cta": {
+    "heading": "Planning ahead, or handling an estate?",
+    "text": "Speak with us about making a will or applying for a grant."
+  },
+  "tc": {
+    "title": "遺囑及遺產承辦",
+    "summary": "草擬遺囑、申請遺囑認證、遺產管理書及跨境遺產承辦事務。",
+    "lede": "為您訂立清晰妥當的遺囑，並穩健引導家屬完成遺產承辦及管理程序。",
+    "overview": "一份草擬妥當的遺囑，能讓摯親在艱難時刻免卻不必要的煩憂與爭拗。我們會細心了解您的家庭與資產狀況，訂立準確體現您意願的遺囑。\n\n遇有親人離世，我們會協助遺囑執行人及家屬申請遺產承辦書及辦理遺產分配；若涉及遺產爭議，本所訴訟團隊亦可提供代表服務。",
+    "matters": [
+      "草擬及見證遺囑（平安紙）",
+      "申請遺囑認證（Grant of Probate）",
+      "申請遺產管理書（無遺囑承辦）",
+      "遺產管理及資產分配",
+      "涉及海外或中國內地資產之遺產",
+      "持久授權書"
+    ],
+    "faqs": [
+      {
+        "q": "如離世前沒有訂立遺囑，遺產會如何處理？",
+        "a": "遺產將按香港《無遺囑者遺產條例》的法定次序分配予親屬，家屬亦須先申請遺產管理書方可處理資產。訂立遺囑可讓您自主決定繼承人及執行人。"
+      },
+      {
+        "q": "申請遺產承辦一般需要多長時間？",
+        "a": "情況簡單的申請通常於遞交文件後數個月內完成；如遺產承辦處提出查詢，或遺產涉及香港以外的資產，所需時間則會較長。"
+      }
+    ],
+    "cta": {
+      "heading": "正考慮訂立遺囑或辦理遺產承辦？",
+      "text": "歡迎與我們聯絡，了解訂立遺囑或申請承辦書的步驟。"
+    }
+  },
+  "sc": {
+    "title": "遗嘱及遗产承办",
+    "summary": "草拟遗嘱、申请遗嘱认证、遗产管理书及跨境遗产承办事务。",
+    "lede": "为您订立清晰妥当的遗嘱，并稳健引导家属完成遗产承办及管理程序。",
+    "overview": "一份草拟妥当的遗嘱，能让挚亲在艰难时刻免却不必要的烦忧与争拗。我们会细心了解您的家庭与资产状况，订立准确体现您意愿的遗嘱。\n\n遇有亲人离世，我们会协助遗嘱执行人及家属申请遗产承办书及办理遗产分配；若涉及遗产争议，本所诉讼团队亦可提供代表服务。",
+    "matters": [
+      "草拟及见证遗嘱（平安纸）",
+      "申请遗嘱认证（Grant of Probate）",
+      "申请遗产管理书（无遗嘱承办）",
+      "遗产管理及资产分配",
+      "涉及海外或中国内地资产之遗产",
+      "持久授权书"
+    ],
+    "faqs": [
+      {
+        "q": "如离世前没有订立遗嘱，遗产会如何处理？",
+        "a": "遗产将按香港《无遗嘱者遗产条例》的法定次序分配予亲属，家属亦须先申请遗产管理书方可处理资产。订立遗嘱可让您自主决定继承人及执行人。"
+      },
+      {
+        "q": "申请遗产承办一般需要多长时间？",
+        "a": "情况简单的申请通常于递交文件后数个月内完成；如遗产承办处提出查询，或遗产涉及香港以外的资产，所需时间则会较长。"
+      }
+    ],
+    "cta": {
+      "heading": "正考虑订立遗嘱或办理遗产承办？",
+      "text": "欢迎与我们联络，了解订立遗嘱或申请承办书的步骤。"
+    }
+  }
+}

@@ -1,10 +1,36 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
-// GitHub Pages project site: https://darrenct.github.io/cytsang-redesign/
-// If the site moves to a custom domain, set `site` to that domain and remove `base`.
+// Defaults build for the GitHub Pages staging demo.
+// For production on a custom domain (e.g., Cloudflare Pages / Netlify), set:
+//   SITE_URL=https://cytsang.com
+//   BASE_PATH=
+//   PUBLIC_IS_DEMO=false
+const site = process.env.SITE_URL || 'https://darrenct.github.io';
+const base = process.env.BASE_PATH !== undefined ? process.env.BASE_PATH : '/cytsang-redesign';
+
 export default defineConfig({
-  site: 'https://darrenct.github.io',
-  base: '/cytsang-redesign',
+  site,
+  ...(base ? { base } : {}),
   trailingSlash: 'always',
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en', 'tc', 'sc'],
+    routing: {
+      prefixDefaultLocale: false,
+    },
+  },
+  integrations: [
+    sitemap({
+      i18n: {
+        defaultLocale: 'en',
+        locales: {
+          en: 'en',
+          tc: 'zh-Hant-HK',
+          sc: 'zh-Hans',
+        },
+      },
+    }),
+  ],
 });

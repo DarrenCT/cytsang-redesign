@@ -1,11 +1,23 @@
 ---
-import { mapsEmbed, mapsLink, site } from '../data/site';
+import { appleMapsLink, getAddress, mapsEmbed, mapsLink } from '../data/site';
+import { ui, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const t = ui[locale].contactPage;
+const addr = getAddress(locale);
 ---
 
 <div class="map">
-  <iframe src={mapsEmbed} title="Map showing the firm's office at Kam Sang Building, Sheung Wan" loading="lazy" referrerpolicy="no-referrer"></iframe>
+  <iframe src={mapsEmbed} title={t.mapTitle} loading="lazy" referrerpolicy="no-referrer"></iframe>
   <div class="map-foot">
-    <span>{site.address.note}</span>
-    <a class="text-link" href={mapsLink} target="_blank" rel="noopener">Get directions &rarr;</a>
+    <span>{addr.note}</span>
+    <div class="map-links">
+      <a class="text-link" href={mapsLink} target="_blank" rel="noopener">{t.googleMaps} &rarr;</a>
+      <a class="text-link" href={appleMapsLink} target="_blank" rel="noopener">{t.appleMaps} &rarr;</a>
+    </div>
   </div>
 </div>

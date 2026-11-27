@@ -1,19 +1,38 @@
 ---
-import { nav, site, url } from '../data/site';
+import { getAddress, getFirmName, getFirmSubName, getNav, site } from '../data/site';
+import { ui, type Locale } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'en' } = Astro.props;
+const t = ui[locale];
+const nav = getNav(locale);
+const addr = getAddress(locale);
+const firmName = getFirmName(locale);
+const subName = locale === 'en' ? getFirmSubName('tc') : site.name;
 const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <div class="en">{site.name}</div>
-      <small>{site.nameZh} · {site.address.oneLine}</small>
+      <div class="en">{firmName}</div>
+      <small>{subName} · {addr.oneLine}</small>
       <small>
-        Tel <a href={site.telHref}>{site.tel}</a> · <a href={`mailto:${site.email}`}>{site.email}</a> · © {site.founded}–{year} {site.name}
+        {t.footer.tel} <a href={site.telHref}>{site.tel}</a> · <a href={`mailto:${site.email}`}>{site.email}</a> · © {site.founded}–{year} {firmName}
       </small>
     </div>
-    <nav aria-label="Footer">
-      {nav.map((item) => <a href={url(item.path)}>{item.short}</a>)}
-    </nav>
+    <div class="footer-links">
+      <nav aria-label={t.navFooter}>
+        {nav.map((item) => <a href={localePath(item.path, locale)}>{item.short}</a>)}
+      </nav>
+      <nav class="legal-nav" aria-label={t.navLegal}>
+        <a href={localePath('/disclaimer/', locale)}>{t.legal.disclaimer}</a>
+        <a href={localePath('/privacy/', locale)}>{t.legal.privacy}</a>
+      </nav>
+    </div>
   </div>
 </footer>

@@ -1,0 +1,96 @@
+{
+  "title": "Notary Public Services",
+  "order": 7,
+  "icon": "document",
+  "kind": "service",
+  "featured": false,
+  "summary": "Notarisation of documents for use outside Hong Kong.",
+  "lede": "Notarisation of documents for use outside Hong Kong, with guidance on apostille and consular legalisation where the receiving country requires it.",
+  "overview": "Documents signed or issued in Hong Kong often need to be notarised before an overseas authority, bank, or court will rely on them. A Notary Public verifies identity, witnesses signatures, and certifies documents so they can be recognised abroad.\n\nMr. Tsang is a Notary Public. We confirm the receiving country's requirements before your appointment, so the document is accepted the first time.",
+  "matters": [
+    "Certified true copies",
+    "Witnessing signatures",
+    "Powers of attorney for overseas use",
+    "Affidavits & declarations",
+    "Company documents",
+    "Overseas property transactions"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/china-attesting.json",
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/wills-probate.json"
+  ],
+  "faqs": [
+    {
+      "q": "Will my document also need an apostille?",
+      "a": "It depends on the destination country. Many require an apostille from the High Court of Hong Kong, or legalisation by their consulate, after notarisation. We will advise on what is needed for your document."
+    },
+    {
+      "q": "Is notarisation accepted in Mainland China?",
+      "a": "Documents for use in Mainland China are normally handled through the China-Appointed Attesting Officer system rather than by a Notary Public. We offer both services."
+    }
+  ],
+  "cta": {
+    "heading": "Need a document notarised?",
+    "text": "Tell us where the document will be used and we'll confirm what is required."
+  },
+  "tc": {
+    "title": "國際公証服務",
+    "summary": "為於香港以外海外地區使用的個人及公司文件辦理國際公証及加簽。",
+    "lede": "為供海外使用的文件辦理國際公証，並就目的地國家要求的香港高等法院加簽（Apostille）或領事館認證提供協助。",
+    "overview": "在香港簽署或簽發的文件，往往須先經國際公証人公証，方獲海外政府機構、銀行或法院接納。國際公証人負責核實身份、見證簽署及認證文件真偽，使其於海外具法律效力。\n\n曾重瑜律師為香港國際公証人。我們會於會面前核實目的地國家的具體要求，確保文件一次過順利獲批。",
+    "matters": [
+      "認證文件核證副本",
+      "見證個人及公司簽署",
+      "海外使用之授權書",
+      "誓章及法定聲明",
+      "公司註冊及商業文件公証",
+      "海外物業買賣文件"
+    ],
+    "faqs": [
+      {
+        "q": "我的文件公証後還需要辦理加簽（Apostille）嗎？",
+        "a": "視乎文件使用國家而定。許多海牙公約成員國要求於國際公証後再到香港高等法院辦理加簽，非成員國則可能需要相關領事館認證。我們會就您的文件說明所需步驟。"
+      },
+      {
+        "q": "國際公証文件可以在中國內地使用嗎？",
+        "a": "供中國內地使用的文件一般須透過中國委託公証人辦理，而非國際公証人。本所同時提供中國公証及國際公証服務。"
+      }
+    ],
+    "cta": {
+      "heading": "需要辦理國際公証文件？",
+      "text": "告訴我們文件將於哪個國家使用，我們會為您確認所需程序。"
+    }
+  },
+  "sc": {
+    "title": "国际公证服务",
+    "summary": "为于香港以外海外地区使用的个人及公司文件办理国际公证及加签。",
+    "lede": "为供海外使用的文件办理国际公证，并就目的地国家要求的香港高等法院加签（Apostille）或领事馆认证提供协助。",
+    "overview": "在香港签署或签发的文件，往往须先经国际公证人公证，方获海外政府机构、银行或法院接纳。国际公证人负责核实身份、见证签署及认证文件真伪，使其于海外具法律效力。\n\n曾重瑜律师为香港国际公证人。我们会于会面前核实目的地国家的具体要求，确保文件一次过顺利获批。",
+    "matters": [
+      "认证文件核证副本",
+      "见证个人及公司签署",
+      "海外使用之授权书",
+      "誓章及法定声明",
+      "公司注册及商业文件公证",
+      "海外物业买卖文件"
+    ],
+    "faqs": [
+      {
+        "q": "我的文件公证后还需要办理加签（Apostille）吗？",
+        "a": "视乎文件使用国家而定。许多海牙公约成员国要求于国际公证后再到香港高等法院办理加签，非成员国则可能需要相关领事馆认证。我们会就您的文件说明所需步骤。"
+      },
+      {
+        "q": "国际公证文件可以在中国内地使用吗？",
+        "a": "供中国内地使用的文件一般须通过中国委托公证人办理，而非国际公证人。本所同时提供中国公证及国际公证服务。"
+      }
+    ],
+    "cta": {
+      "heading": "需要办理国际公证文件？",
+      "text": "告诉我们文件将于哪个国家使用，我们会为您确认所需程序。"
+    }
+  }
+}

@@ -1,15 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
-import { url } from '../data/site';
+import { ui } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
+
+const t = ui.en.notFound;
 ---
 
-<Base title="Page not found">
+<Base locale="en" title={t.title}>
   <section class="notfound">
     <div class="wrap">
-      <div class="eyebrow" style="color: var(--brass)">404</div>
-      <h1>We couldn't find that page.</h1>
-      <p>It may have moved, or the address may be mistyped.</p>
-      <a class="btn" href={url('/')}>Back to the homepage</a>
+      <div class="eyebrow" style="color: var(--brass-text)">404</div>
+      <h1>{t.heading}</h1>
+      <p>{t.body}</p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a class="btn" href={localePath('/', 'en')}>{t.back}</a>
+        <a class="btn ghost" href={localePath('/', 'tc')}>{ui.tc.notFound.back}</a>
+        <a class="btn ghost" href={localePath('/', 'sc')}>{ui.sc.notFound.back}</a>
+      </div>
     </div>
   </section>
 </Base>

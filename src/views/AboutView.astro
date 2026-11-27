@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import SubHero from '../components/SubHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { cmsPages, getUsefulLinks, site } from '../data/site';
+import { ui, type Locale } from '../i18n/ui';
+import { localePath, pickText, renderMarkdown } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui[locale];
+const page = t.aboutPage;
+const aboutMd = pickText(locale, cmsPages.about.en, cmsPages.about.tc, cmsPages.about.sc);
+const aboutHtml = renderMarkdown(aboutMd);
+const links = getUsefulLinks(locale);
+---
+
+<Base locale={locale} title={page.title} description={page.description}>
+  <SubHero
+    locale={locale}
+    eyebrow={page.eyebrow}
+    title={page.heroTitle}
+    lede={page.heroLede}
+    crumbs={[{ label: page.title }]}
+  />
+
+  <div class="wrap">
+    <div class="layout">
+      <div class="prose">
+        <Fragment set:html={aboutHtml} />
+        <p><a href={localePath('/practice/', locale)}>{page.viewPractice}</a></p>
+      </div>
+
+      <aside class="side">
+        <div class="side-card">
+          <h3>{page.atAGlance}</h3>
+          <ul class="related">
+            <li><div class="plain"><span>{page.established}</span><span>{site.founded}{page.establishedSuffix}</span></div></li>
+            <li><div class="plain"><span>{page.languages}</span><span>{page.languagesValue}</span></div></li>
+            <li><div class="plain"><span>{page.office}</span><span>{page.officeValue}</span></div></li>
+          </ul>
+        </div>
+        <div class="side-card dark">
+          <h3>{page.speakHeading}</h3>
+          <p>{page.speakText}</p>
+          <a href={localePath('/contact/', locale)} class="btn light block">{t.ctaBtn}</a>
+        </div>
+        {links.length > 0 && (
+          <div class="side-card" id="links">
+            <h3>{page.usefulLinks}</h3>
+            <ul class="related">
+              {links.map((item) => (
+                <li>
+                  <a href={item.url} target="_blank" rel="noopener">
+                    {item.label} <span class="ar">&rarr;</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+
+  <CtaBand locale={locale} />
+</Base>

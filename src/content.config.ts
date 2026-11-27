@@ -7,29 +7,80 @@ export const iconNames = [
   'house', 'shield', 'users', 'globe', 'chart', 'lock', 'will',
 ] as const;
 
-const practice = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/practice' }),
+const optStr = z.string().nullish();
+const optStrList = z.array(z.string()).nullish().transform((v) => (v ?? []).filter(Boolean));
+const faqItem = z.object({ q: z.string(), a: z.string() });
+const ctaBlock = z
+  .object({
+    heading: optStr,
+    text: optStr,
+  })
+  .nullish();
+
+const localizedPersonFields = z
+  .object({
+    name: optStr,
+    role: optStr,
+    summary: optStr,
+    practice: optStr,
+    academic: optStrList,
+    admissions: optStrList,
+    qualifications: optStrList,
+  })
+  .nullish();
+
+const people = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/people' }),
   schema: z.object({
-    title: z.string(),
-    /** Display order on the practice index and homepage. */
-    order: z.number(),
-    icon: z.enum(iconNames),
-    /** Picks the default "Our approach" steps. */
-    kind: z.enum(['contentious', 'advisory', 'service']),
-    /** Shown in the homepage grid. */
-    featured: z.boolean().default(false),
-    /** One line for cards. */
-    summary: z.string(),
-    /** Intro under the page title. */
-    lede: z.string(),
-    matters: z.array(z.string()),
-    /** People ids from src/data/people.ts */
-    contacts: z.array(z.string()),
-    /** Slugs of related practice areas. */
-    related: z.array(z.string()),
-    faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
-    cta: z.object({ heading: z.string(), text: z.string() }).optional(),
+    name: z.string(),
+    role: z.string(),
+    active: z.boolean().default(true),
+    featuredOnHome: z.boolean().default(false),
+    group: z.enum(['leadership', 'team']).default('team'),
+    order: z.number().default(10),
+    photo: optStr,
+    initial: optStr,
+    summary: optStr,
+    practice: optStr,
+    academic: optStrList,
+    admissions: optStrList,
+    qualifications: optStrList,
+    tc: localizedPersonFields,
+    sc: localizedPersonFields,
   }),
 });
 
-export const collections = { practice };
+const localizedPracticeFields = z
+  .object({
+    title: optStr,
+    summary: optStr,
+    lede: optStr,
+    overview: optStr,
+    matters: optStrList,
+    faqs: z.array(faqItem).nullish(),
+    cta: ctaBlock,
+  })
+  .nullish();
+
+const practice = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/practice' }),
+  schema: z.object({
+    title: z.string(),
+    order: z.number().default(10),
+    icon: z.enum(iconNames).default('scales'),
+    kind: z.enum(['contentious', 'advisory', 'service']).default('contentious'),
+    featured: z.boolean().default(false),
+    summary: z.string(),
+    lede: z.string(),
+    overview: z.string(),
+    matters: optStrList,
+    contacts: optStrList,
+    related: optStrList,
+    faqs: z.array(faqItem).nullish().transform((v) => v ?? []),
+    cta: ctaBlock,
+    tc: localizedPracticeFields,
+    sc: localizedPracticeFields,
+  }),
+});
+
+export const collections = { people, practice };

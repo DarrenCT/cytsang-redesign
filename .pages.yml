@@ -1,0 +1,531 @@
+# Pages CMS configuration — https://app.pagescms.org
+# Connect this repository in Pages CMS and invite editors by email (no GitHub account required).
+
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  # 1. Our People (Staff directory — highest frequency updates)
+  - name: people
+    label: Our People (團隊成員)
+    type: collection
+    path: src/content/people
+    format: json
+    filename: "{primary}.json"
+    primary: name
+    view:
+      fields: [name, role, group, order, active]
+      primary: name
+      sort: [order, name]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: name
+        label: Name (English)
+        type: string
+        required: true
+        description: Full name as displayed on the English site, e.g. Mr. Tsang Chung Yu
+      - name: role
+        label: Role / Title (English)
+        type: string
+        required: true
+        description: e.g. Principal, Senior Associate, Consultant, Associate
+      - name: active
+        label: Visible on Website
+        type: boolean
+        default: true
+        description: Uncheck to hide this profile without deleting it (useful for drafting new hires or archiving departed staff).
+      - name: featuredOnHome
+        label: Feature on Homepage
+        type: boolean
+        default: false
+        description: Show this lawyer in the "Our People" highlight section on the homepage.
+      - name: group
+        label: Directory Section
+        type: select
+        default: team
+        options:
+          values:
+            - value: leadership
+              label: Leadership & Detailed Profiles (Top section)
+            - value: team
+              label: Consultants & Associates (Team grid)
+      - name: order
+        label: Display Order
+        type: number
+        default: 10
+        description: Lower numbers appear first (e.g. 1, 2, 3...).
+      - name: photo
+        label: Portrait Photo (Optional)
+        type: image
+        description: Upload a square or portrait headshot. If left empty, a monogram initial avatar is shown automatically.
+      - name: initial
+        label: Monogram Initial (Optional)
+        type: string
+        description: Single letter shown when no portrait photo is uploaded (e.g. T). Auto-detected if blank.
+      - name: summary
+        label: Short Summary (English)
+        type: text
+        description: 1–2 sentence overview shown on homepage cards.
+      - name: practice
+        label: Full Practice Bio (English)
+        type: text
+        description: Full profile paragraph shown on the Our People page.
+      - name: academic
+        label: Education (English)
+        type: string
+        list: true
+      - name: admissions
+        label: Admissions (English)
+        type: string
+        list: true
+      - name: qualifications
+        label: Statutory Appointments & Qualifications (English)
+        type: string
+        list: true
+        description: e.g. China-Appointed Attesting Officer, Notary Public, Civil Celebrant of Marriages
+      - name: tc
+        label: Traditional Chinese (繁體中文)
+        type: object
+        fields:
+          - name: name
+            label: 姓名（繁體中文）
+            type: string
+          - name: role
+            label: 職銜（繁體中文）
+            type: string
+          - name: summary
+            label: 簡介（繁體中文）
+            type: text
+          - name: practice
+            label: 執業範圍介紹（繁體中文）
+            type: text
+          - name: academic
+            label: 學歷（繁體中文）
+            type: string
+            list: true
+          - name: admissions
+            label: 執業資格（繁體中文）
+            type: string
+            list: true
+          - name: qualifications
+            label: 公職及委任（繁體中文）
+            type: string
+            list: true
+      - name: sc
+        label: Simplified Chinese (简体中文)
+        type: object
+        fields:
+          - name: name
+            label: 姓名（简体中文）
+            type: string
+          - name: role
+            label: 职衔（简体中文）
+            type: string
+          - name: summary
+            label: 简介（简体中文）
+            type: text
+          - name: practice
+            label: 执业范围介绍（简体中文）
+            type: text
+          - name: academic
+            label: 学历（简体中文）
+            type: string
+            list: true
+          - name: admissions
+            label: 执业资格（简体中文）
+            type: string
+            list: true
+          - name: qualifications
+            label: 公职及委任（简体中文）
+            type: string
+            list: true
+
+  # 2. Practice Areas (All 15 areas in EN / TC / SC)
+  - name: practice
+    label: Practice Areas (業務範圍)
+    type: collection
+    path: src/content/practice
+    format: json
+    filename: "{primary}.json"
+    primary: title
+    view:
+      fields: [title, order, featured, kind]
+      primary: title
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Title (English)
+        type: string
+        required: true
+      - name: order
+        label: Display Order
+        type: number
+        default: 10
+      - name: featured
+        label: Feature on Homepage Grid
+        type: boolean
+        default: false
+      - name: kind
+        label: Practice Type (picks default "Our Approach" steps)
+        type: select
+        default: contentious
+        options:
+          values:
+            - value: contentious
+              label: Contentious / Litigation
+            - value: advisory
+              label: Advisory / Transactional
+            - value: service
+              label: Attesting / Notarial / Celebrant Service
+      - name: icon
+        label: Card Icon
+        type: select
+        default: scales
+        options:
+          values:
+            - scales
+            - briefcase
+            - family
+            - star
+            - injury
+            - document
+            - seal
+            - rings
+            - house
+            - shield
+            - users
+            - globe
+            - chart
+            - lock
+            - will
+      - name: contacts
+        label: Key Contacts (Lawyers)
+        type: reference
+        description: Select lawyers to feature in the sidebar. Deactivating a lawyer hides them safely without breaking this page.
+        options:
+          collection: people
+          multiple: true
+          search: name,role
+          value: "{path}"
+          label: "{name} ({role})"
+      - name: related
+        label: Related Practice Areas
+        type: reference
+        options:
+          collection: practice
+          multiple: true
+          search: title
+          value: "{path}"
+          label: "{title}"
+      - name: summary
+        label: Card Summary (English)
+        type: string
+        required: true
+      - name: lede
+        label: Page Introduction (English)
+        type: text
+        required: true
+      - name: overview
+        label: Overview Body (English)
+        type: rich-text
+        required: true
+      - name: matters
+        label: Matters We Handle (English)
+        type: string
+        list: true
+      - name: faqs
+        label: Common Questions (English)
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+            required: true
+          - name: a
+            label: Answer
+            type: text
+            required: true
+      - name: cta
+        label: Bottom Call-to-Action (English, Optional)
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: tc
+        label: Traditional Chinese (繁體中文)
+        type: object
+        fields:
+          - name: title
+            label: 標題（繁體中文）
+            type: string
+          - name: summary
+            label: 卡片簡介（繁體中文）
+            type: string
+          - name: lede
+            label: 頁面引言（繁體中文）
+            type: text
+          - name: overview
+            label: 概覽內容（繁體中文）
+            type: rich-text
+          - name: matters
+            label: 處理事項（繁體中文）
+            type: string
+            list: true
+          - name: faqs
+            label: 常見問題（繁體中文）
+            type: object
+            list: true
+            fields:
+              - name: q
+                label: 問題
+                type: string
+                required: true
+              - name: a
+                label: 解答
+                type: text
+                required: true
+          - name: cta
+            label: 頁尾行動呼籲（繁體中文，選填）
+            type: object
+            fields:
+              - name: heading
+                label: 標題
+                type: string
+              - name: text
+                label: 內文
+                type: text
+      - name: sc
+        label: Simplified Chinese (简体中文)
+        type: object
+        fields:
+          - name: title
+            label: 标题（简体中文）
+            type: string
+          - name: summary
+            label: 卡片简介（简体中文）
+            type: string
+          - name: lede
+            label: 页面引言（简体中文）
+            type: text
+          - name: overview
+            label: 概览内容（简体中文）
+            type: rich-text
+          - name: matters
+            label: 处理事项（简体中文）
+            type: string
+            list: true
+          - name: faqs
+            label: 常见问题（简体中文）
+            type: object
+            list: true
+            fields:
+              - name: q
+                label: 问题
+                type: string
+                required: true
+              - name: a
+                label: 解答
+                type: text
+                required: true
+          - name: cta
+            label: 页尾行动呼吁（简体中文，选填）
+            type: object
+            fields:
+              - name: heading
+                label: 标题
+                type: string
+              - name: text
+                label: 正文
+                type: text
+
+  # 3. Office Info & Notices
+  - name: firm
+    label: Office Info & Notices (事務所資訊及公告)
+    type: file
+    path: src/content/settings/firm.json
+    format: json
+    fields:
+      - name: announcement
+        label: Site-Wide Notice Banner (Optional)
+        type: object
+        description: Use for holiday closures (e.g. Chinese New Year), typhoon notices, or office updates.
+        fields:
+          - name: enabled
+            label: Show Notice Banner
+            type: boolean
+            default: false
+          - name: en
+            label: Notice Text (English)
+            type: string
+          - name: tc
+            label: 公告內容（繁體中文）
+            type: string
+          - name: sc
+            label: 公告内容（简体中文）
+            type: string
+      - name: name
+        label: Firm Name (English)
+        type: string
+        required: true
+      - name: shortName
+        label: Short Firm Name (English)
+        type: string
+        required: true
+      - name: nameTc
+        label: Firm Name (繁體中文)
+        type: string
+        required: true
+      - name: nameSc
+        label: Firm Name (简体中文)
+        type: string
+        required: true
+      - name: founded
+        label: Year Founded
+        type: number
+        required: true
+      - name: tel
+        label: Telephone
+        type: string
+        required: true
+      - name: telHref
+        label: Telephone Link (e.g. tel:+85235832601)
+        type: string
+        required: true
+      - name: fax
+        label: Fax
+        type: string
+        required: true
+      - name: email
+        label: Contact Email
+        type: string
+        required: true
+      - name: officeHours
+        label: Office Hours
+        type: object
+        fields:
+          - name: en
+            label: English
+            type: string
+          - name: tc
+            label: 繁體中文
+            type: string
+          - name: sc
+            label: 简体中文
+            type: string
+      - name: address
+        label: Office Address
+        type: object
+        fields:
+          - name: linesEn
+            label: Address Lines (English)
+            type: string
+            list: true
+          - name: oneLineEn
+            label: Single-Line Address (English)
+            type: string
+          - name: noteEn
+            label: Location Note (English)
+            type: string
+          - name: linesTc
+            label: 地址（繁體中文）
+            type: string
+            list: true
+          - name: oneLineTc
+            label: 單行地址（繁體中文）
+            type: string
+          - name: noteTc
+            label: 交通備註（繁體中文）
+            type: string
+          - name: linesSc
+            label: 地址（简体中文）
+            type: string
+            list: true
+          - name: oneLineSc
+            label: 单行地址（简体中文）
+            type: string
+          - name: noteSc
+            label: 交通备注（简体中文）
+            type: string
+          - name: mapQuery
+            label: Map Search Query
+            type: string
+      - name: links
+        label: Useful Links
+        type: object
+        list: true
+        fields:
+          - name: en
+            label: Label (English)
+            type: string
+            required: true
+          - name: tc
+            label: 標題（繁體中文）
+            type: string
+          - name: sc
+            label: 标题（简体中文）
+            type: string
+          - name: url
+            label: URL
+            type: string
+            required: true
+
+  # 4. Firm Profile & Legal Pages
+  - name: pages
+    label: Firm Profile & Legal Pages (本所介紹及法律聲明)
+    type: file
+    path: src/content/settings/pages.json
+    format: json
+    fields:
+      - name: about
+        label: The Firm / Profile Page (本所介紹)
+        type: object
+        fields:
+          - name: en
+            label: Profile Body (English)
+            type: rich-text
+            required: true
+          - name: tc
+            label: 本所介紹內容（繁體中文）
+            type: rich-text
+          - name: sc
+            label: 本所介绍内容（简体中文）
+            type: rich-text
+      - name: disclaimer
+        label: Legal Disclaimer Page (免責聲明)
+        type: object
+        fields:
+          - name: en
+            label: Disclaimer (English)
+            type: rich-text
+            required: true
+          - name: tc
+            label: 免責聲明（繁體中文）
+            type: rich-text
+          - name: sc
+            label: 免责声明（简体中文）
+            type: rich-text
+      - name: privacy
+        label: Privacy Policy & PDPO Statement (私隱政策)
+        type: object
+        fields:
+          - name: en
+            label: Privacy Policy (English)
+            type: rich-text
+            required: true
+          - name: tc
+            label: 私隱政策聲明（繁體中文）
+            type: rich-text
+          - name: sc
+            label: 隐私政策声明（简体中文）
+            type: rich-text

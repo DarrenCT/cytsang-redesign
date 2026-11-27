@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import SubHero from '../components/SubHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Avatar from '../components/Avatar.astro';
+import { getPeople } from '../data/people';
+import { ui, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const page = ui[locale].peoplePage;
+const people = await getPeople(locale);
+const leadership = people.filter((p) => p.group === 'leadership');
+const team = people.filter((p) => p.group !== 'leadership');
+---
+
+<Base locale={locale} title={page.title} description={page.description}>
+  <SubHero
+    locale={locale}
+    eyebrow={page.eyebrow}
+    title={page.heroTitle}
+    lede={page.heroLede}
+    crumbs={[{ label: page.title }]}
+  />
+
+  {leadership.length > 0 && (
+    <section class="block">
+      <div class="wrap">
+        {leadership.map((p) => (
+          <article class="profile" id={p.id}>
+            <Avatar photo={p.photo} initial={p.initial} name={p.name} />
+            <div>
+              <h2>{p.name}</h2>
+              <div class="role">
+                {p.role}
+                {p.secondaryName && (
+                  <> · <span lang={p.secondaryLang}>{p.secondaryName}</span></>
+                )}
+              </div>
+              {p.practice && <p>{p.practice}</p>}
+              {(p.academic.length > 0 || p.admissions.length > 0 || p.qualifications.length > 0) && (
+                <div class="facts">
+                  {p.academic.length > 0 && (
+                    <div>
+                      <h3>{page.education}</h3>
+                      <ul>{p.academic.map((a) => <li>{a}</li>)}</ul>
+                    </div>
+                  )}
+                  {p.admissions.length > 0 && (
+                    <div>
+                      <h3>{page.admitted}</h3>
+                      <ul>{p.admissions.map((a) => <li>{a}</li>)}</ul>
+                    </div>
+                  )}
+                  {p.qualifications.length > 0 && (
+                    <div>
+                      <h3>{page.appointments}</h3>
+                      <ul>{p.qualifications.map((q) => <li>{q}</li>)}</ul>
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {team.length > 0 && (
+    <section class="block alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">{page.teamEyebrow}</div>
+          <h2>{page.teamHeading}</h2>
+        </div>
+        <div class="team">
+          {team.map((p) => (
+            <div class="person" id={p.id}>
+              <Avatar photo={p.photo} initial={p.initial} name={p.name} />
+              <div>
+                <h3>{p.name}</h3>
+                <div class="role">
+                  {p.role}
+                  {p.secondaryName && (
+                    <> · <span lang={p.secondaryLang}>{p.secondaryName}</span></>
+                  )}
+                </div>
+                {(p.summary || p.practice) && <p>{p.summary || p.practice}</p>}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <CtaBand locale={locale} />
+</Base>

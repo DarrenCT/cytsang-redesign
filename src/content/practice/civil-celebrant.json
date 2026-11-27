@@ -1,0 +1,94 @@
+{
+  "title": "Civil Celebrant of Marriages",
+  "order": 15,
+  "icon": "rings",
+  "kind": "service",
+  "featured": false,
+  "summary": "Marriage ceremonies conducted at a time and place of your choosing.",
+  "lede": "A marriage ceremony conducted by a Civil Celebrant of Marriages, at a time and place of your choosing in Hong Kong.",
+  "overview": "Couples in Hong Kong can marry outside a Marriage Registry, with a civil celebrant officiating at the venue and time they choose. Mr. Tsang is a Civil Celebrant of Marriages.\n\nWe handle the legal formalities — giving notice of intended marriage, conducting the ceremony, and registering the marriage afterwards — so that you can concentrate on the day itself.",
+  "matters": [
+    "Notice of intended marriage",
+    "Ceremonies at a venue of your choice",
+    "Evening & weekend ceremonies",
+    "Couples living outside Hong Kong",
+    "Registration of the marriage"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/family.json",
+    "src/content/practice/wills-probate.json",
+    "src/content/practice/china-attesting.json",
+    "src/content/practice/notary-public.json"
+  ],
+  "faqs": [
+    {
+      "q": "How far ahead should we plan?",
+      "a": "Notice of intended marriage has to be given in advance — generally at least 15 days before the ceremony — and the marriage must take place within three months of the notice. Contact us early so the paperwork fits your date."
+    },
+    {
+      "q": "Where can the ceremony be held?",
+      "a": "Almost anywhere in Hong Kong other than a Marriage Registry or a licensed place of worship — a hotel, a restaurant, your home, or outdoors."
+    }
+  ],
+  "cta": {
+    "heading": "Planning your wedding?",
+    "text": "Tell us your date and venue and we'll explain the steps and the timing."
+  },
+  "tc": {
+    "title": "婚姻監禮",
+    "summary": "由婚姻監禮人於香港任何您選擇的時間及場地主持合法證婚儀式。",
+    "lede": "由婚姻監禮人於香港任何自選時間及場地主持莊重而合法的婚禮證婚儀式。",
+    "overview": "新人毋須局限於婚姻登記處，可委任婚姻監禮人於心儀的時間及場地主持婚禮。曾重瑜律師為香港政府委任的婚姻監禮人。\n\n本所為您辦妥所有法定手續——包括遞交擬結婚通知書、主持證婚儀式及事後向婚姻登記處辦理註冊——讓您安心專注於大喜日子。",
+    "matters": [
+      "代辦擬結婚通知書",
+      "於酒店、酒樓或自選場地證婚",
+      "晚間及週末證婚服務",
+      "海外或內地新人來港註冊結婚",
+      "辦理正式結婚登記手續"
+    ],
+    "faqs": [
+      {
+        "q": "我們應提早多久預約及遞交擬結婚通知書？",
+        "a": "擬結婚通知書一般須於婚禮前至少15日遞交，而婚禮須於遞交通知書後三個月內舉行。建議及早聯絡我們，以便妥善配合您的婚期。"
+      },
+      {
+        "q": "證婚儀式可以在哪些地方舉行？",
+        "a": "除婚姻登記處及特許禮拜場所外，幾乎香港任何地點均可——包括酒店、餐廳、家中或戶外場地。"
+      }
+    ],
+    "cta": {
+      "heading": "正在籌備婚禮？",
+      "text": "告訴我們您的婚期及場地，我們會為您詳細安排手續與時間表。"
+    }
+  },
+  "sc": {
+    "title": "婚姻监礼",
+    "summary": "由婚姻监礼人于香港任何您选择的时间及场地主持合法证婚仪式。",
+    "lede": "由婚姻监礼人于香港任何自选时间及场地主持庄重而合法的婚礼证婚仪式。",
+    "overview": "新人无须局限于婚姻登记处，可委任婚姻监礼人于心仪的时间及场地主持婚礼。曾重瑜律师为香港政府委任的婚姻监礼人。\n\n本所为您办妥所有法定手续——包括递交拟结婚通知书、主持证婚仪式及事后向婚姻登记处办理注册——让您安心专注于大喜日子。",
+    "matters": [
+      "代办拟结婚通知书",
+      "于酒店、酒楼或自选场地证婚",
+      "晚间及周末证婚服务",
+      "海外或内地新人来港注册结婚",
+      "办理正式结婚登记手续"
+    ],
+    "faqs": [
+      {
+        "q": "我们应提早多久预约及递交拟结婚通知书？",
+        "a": "拟结婚通知书一般须于婚礼前至少15日递交，而婚礼须于递交通知书后三个月内举行。建议及早联络我们，以便妥善配合您的婚期。"
+      },
+      {
+        "q": "证婚仪式可以在哪些地方举行？",
+        "a": "除婚姻登记处及特许礼拜场所外，几乎香港任何地点均可——包括酒店、餐厅、家中或户外场地。"
+      }
+    ],
+    "cta": {
+      "heading": "正在筹备婚礼？",
+      "text": "告诉我们您的婚期及场地，我们会为您详细安排手续与时间表。"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+---
+import Base from '../layouts/Base.astro';
+import SubHero from '../components/SubHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Avatar from '../components/Avatar.astro';
+import { getApproachSteps, resolveRelatedPractice, type LocalizedPractice } from '../data/practice';
+import { getPeople, resolvePeopleRefs } from '../data/people';
+import { ui, type Locale } from '../i18n/ui';
+import { localePath, renderMarkdown } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+  entry: LocalizedPractice;
+  areas: LocalizedPractice[];
+}
+
+const { locale, entry, areas } = Astro.props;
+const t = ui[locale];
+const d = t.practiceDetail;
+const steps = getApproachSteps(entry.kind, locale);
+const activePeople = await getPeople(locale);
+const contacts = resolvePeopleRefs(entry.contacts, activePeople);
+const related = resolveRelatedPractice(entry.related, areas);
+const overviewHtml = renderMarkdown(entry.overview);
+---
+
+<Base locale={locale} title={entry.title} description={entry.lede}>
+  <SubHero
+    locale={locale}
+    eyebrow={d.eyebrow}
+    title={entry.title}
+    lede={entry.lede}
+    crumbs={[{ label: t.nav.practice.label, path: '/practice/' }, { label: entry.title }]}
+  />
+
+  <div class="wrap">
+    <div class="layout">
+      <div class="prose">
+        <h2>{d.overview}</h2>
+        <Fragment set:html={overviewHtml} />
+
+        {entry.matters.length > 0 && (
+          <>
+            <h2>{d.matters}</h2>
+            <ul class="handle">
+              {entry.matters.map((m) => <li>{m}</li>)}
+            </ul>
+          </>
+        )}
+
+        <h2>{d.approach}</h2>
+        <div class="steps">
+          {steps.map((s, i) => (
+            <div class="step">
+              <div class="n">{String(i + 1).padStart(2, '0')}</div>
+              <h3>{s.title}</h3>
+              <p>{s.text}</p>
+            </div>
+          ))}
+        </div>
+
+        {entry.faqs.length > 0 && (
+          <>
+            <h2>{d.faqs}</h2>
+            <div class="faq">
+              {entry.faqs.map((f, i) => (
+                <details open={i === 0}>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </>
+        )}
+      </div>
+
+      <aside class="side">
+        <div class="side-card dark">
+          <h3>{d.speakHeading}</h3>
+          <p>{d.speakText}</p>
+          <a href={localePath('/contact/', locale)} class="btn light block">{t.ctaBtn}</a>
+        </div>
+        {contacts.length > 0 && (
+          <div class="side-card">
+            <h3>{d.keyContacts}</h3>
+            <div class="contacts">
+              {contacts.map((p) => (
+                <a class="ct" href={localePath(`/people/#${p.id}`, locale)}>
+                  <Avatar photo={p.photo} initial={p.initial} name={p.name} />
+                  <div>
+                    <div class="nm">{p.name}</div>
+                    <div class="rl">{p.role}</div>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+        {related.length > 0 && (
+          <div class="side-card">
+            <h3>{d.related}</h3>
+            <ul class="related">
+              {related.map((r) => (
+                <li>
+                  <a href={localePath(`/practice/${r.id}/`, locale)}>
+                    {r.title} <span class="ar">&rarr;</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+
+  <CtaBand locale={locale} heading={entry.cta?.heading} text={entry.cta?.text} />
+</Base>

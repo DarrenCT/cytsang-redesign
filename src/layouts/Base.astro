@@ -1,42 +1,88 @@
 ---
+import '@fontsource/cormorant-garamond/500.css';
+import '@fontsource/cormorant-garamond/600.css';
+import '@fontsource/cormorant-garamond/700.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { site, url } from '../data/site';
+import { firm, getAddress, getAnnouncement, getFirmName, isDemo, site } from '../data/site';
+import { htmlLang, locales, ui, type Locale } from '../i18n/ui';
+import { switchLocaleUrl, url } from '../i18n/utils';
 
 interface Props {
+  locale?: Locale;
   title?: string;
   description?: string;
 }
 
-const { title, description = site.description } = Astro.props;
-const fullTitle = title ? `${title} | ${site.shortName}` : `${site.name} | Hong Kong`;
+const { locale = 'en', title, description } = Astro.props;
+const t = ui[locale];
+const firmName = getFirmName(locale);
+const shortFirm = locale === 'en' ? site.shortName : firmName;
+const fullTitle = title ? `${title} | ${shortFirm}` : locale === 'en' ? `${firmName} | Hong Kong` : firmName;
+const metaDescription = description ?? t.metaDescription;
+const announcement = getAnnouncement(locale);
+
+const canonicalUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined;
+const alternates = Astro.site
+  ? locales.map((loc) => ({
+      hreflang: htmlLang[loc],
+      href: new URL(switchLocaleUrl(Astro.url.pathname, loc), Astro.site!).toString(),
+    }))
+  : [];
+
+const addr = getAddress('en');
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LegalService',
+  name: firm.name,
+  alternateName: firm.nameTc,
+  url: Astro.site ? new URL(url('/'), Astro.site).toString() : undefined,
+  telephone: `+852 ${firm.tel}`,
+  faxNumber: `+852 ${firm.fax}`,
+  email: firm.email,
+  foundingDate: String(firm.founded),
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '23/F, Kam Sang Building, No. 257 Des Voeux Road Central, Sheung Wan',
+    addressLocality: 'Hong Kong',
+    addressCountry: 'HK',
+  },
+  areaServed: ['Hong Kong', 'Mainland China'],
+  availableLanguage: ['English', 'Cantonese', 'Mandarin'],
+  description: addr.oneLine,
+};
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={htmlLang[locale]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
-    <!-- Demo build: keep it out of search results so it never competes with the firm's live site. -->
-    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content={metaDescription} />
+    {isDemo && <meta name="robots" content="noindex, nofollow" />}
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    {alternates.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />)}
+    {alternates.length > 0 && <link rel="alternate" hreflang="x-default" href={alternates[0].href} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={metaDescription} />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
     <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+TC:wght@500;600&display=swap"
-      rel="stylesheet"
-    />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
-    <div class="ribbon">Redesign demo — C.Y. Tsang &amp; Co. · draft content for review, not the firm's live site</div>
-    <Header />
+    <a class="skip" href="#main">{t.skip}</a>
+    {isDemo && <div class="ribbon">{t.demoRibbon}</div>}
+    {announcement && <div class="notice-banner" role="status">{announcement}</div>}
+    <Header locale={locale} />
     <main id="main">
       <slot />
     </main>
-    <Footer />
+    <Footer locale={locale} />
   </body>
 </html>

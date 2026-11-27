@@ -1,0 +1,96 @@
+{
+  "title": "Personal Injury & Employees' Compensation",
+  "order": 5,
+  "icon": "injury",
+  "kind": "contentious",
+  "featured": true,
+  "summary": "Accident claims and employees' compensation, acting for victims and the legally aided.",
+  "lede": "Compensation claims for people injured in accidents or at work — including claims funded by legal aid.",
+  "overview": "An injury can affect your health, your income, and your family all at once. We act for accident victims to recover the compensation the law provides — for pain and suffering, lost earnings, medical expenses, and future needs.\n\nWhere an injury happens at work, there are usually two routes to compensation: the no-fault employees' compensation scheme and a common law claim for negligence. We advise on both and pursue them together where appropriate.",
+  "matters": [
+    "Workplace accidents",
+    "Employees' compensation claims",
+    "Traffic accidents",
+    "Slip, trip & fall claims",
+    "Fatal accident claims",
+    "Legally aided claims"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/civil-litigation.json",
+    "src/content/practice/employment.json",
+    "src/content/practice/wills-probate.json"
+  ],
+  "faqs": [
+    {
+      "q": "Is there a time limit for making a claim?",
+      "a": "Yes, and the limits are strict — generally three years from the accident for a personal injury claim and two years for an employees' compensation claim. It is important to take advice early."
+    },
+    {
+      "q": "I can't afford legal fees. Can I still claim?",
+      "a": "You may be eligible for legal aid, which is subject to means and merits tests by the Legal Aid Department. We act for legally aided persons and can explain how to apply."
+    }
+  ],
+  "cta": {
+    "heading": "Injured in an accident?",
+    "text": "Speak with us about your claim. Time limits apply, so it is worth asking early."
+  },
+  "tc": {
+    "title": "人身傷亡及僱員賠償",
+    "summary": "意外索償及工傷僱員賠償，代表傷亡受害人及受法律援助人士。",
+    "lede": "為因意外或工傷受傷人士追討應得賠償——包括透過法律援助進行之索償。",
+    "overview": "意外傷亡往往同時衝擊您的健康、收入與家庭生活。我們代表受害人依法追討合理賠償——涵蓋痛楚及喪失生活樂趣、收入損失、醫療開支及日後照護需要。\n\n如屬工傷意外，一般可循兩大途徑索償：毋須證明過失的《僱員補償條例》法定賠償，以及普通法疏忽索償。我們會就兩者提供意見，並在合適情況下一併提出申索。",
+    "matters": [
+      "工業及工作場所意外",
+      "僱員賠償（工傷）申索",
+      "交通意外索償",
+      "滑倒、絆倒及跌傷索償",
+      "致命意外索償",
+      "法律援助案件"
+    ],
+    "faqs": [
+      {
+        "q": "提出人身傷亡或工傷索償有時限嗎？",
+        "a": "有，且時限十分嚴格——一般而言，人身傷亡普通法索償須於意外發生起計三年內提出，僱員補償申索則為兩年。建議及早尋求法律意見。"
+      },
+      {
+        "q": "如未能負擔律師費，仍可提出索償嗎？",
+        "a": "您可能符合申請法律援助的資格，須通過法律援助署的經濟審查及案情審查。本所代表受法律援助人士，並可向您說明申請程序。"
+      }
+    ],
+    "cta": {
+      "heading": "因意外或工傷受傷？",
+      "text": "歡迎及早聯絡我們了解您的索償權益，以免錯過法定時限。"
+    }
+  },
+  "sc": {
+    "title": "人身伤亡及雇员赔偿",
+    "summary": "意外索赔及工伤雇员赔偿，代表伤亡受害人及受法律援助人士。",
+    "lede": "为因意外或工伤受伤人士追讨应得赔偿——包括通过法律援助进行之索赔。",
+    "overview": "意外伤亡往往同时冲击您的健康、收入与家庭生活。我们代表受害人依法追讨合理赔偿——涵盖痛楚及丧失生活乐趣、收入损失、医疗开支及日后照护需要。\n\n如属工伤意外，一般可循两大途径索赔：无须证明过失的《雇员补偿条例》法定赔偿，以及普通法疏忽索赔。我们会就两者提供意见，并在合适情况下一并提出申索。",
+    "matters": [
+      "工业及工作场所意外",
+      "雇员赔偿（工伤）申索",
+      "交通意外索赔",
+      "滑倒、绊倒及跌伤索赔",
+      "致命意外索赔",
+      "法律援助案件"
+    ],
+    "faqs": [
+      {
+        "q": "提出人身伤亡或工伤索赔有时限吗？",
+        "a": "有，且时限十分严格——一般而言，人身伤亡普通法索赔须于意外发生起计三年内提出，雇员补偿申索则为两年。建议及早寻求法律意见。"
+      },
+      {
+        "q": "如未能负担律师费，仍可提出索赔吗？",
+        "a": "您可能符合申请法律援助的资格，须通过法律援助署的经济审查及案情审查。本所代表受法律援助人士，并可向您说明申请程序。"
+      }
+    ],
+    "cta": {
+      "heading": "因意外或工伤受伤？",
+      "text": "欢迎及早联络我们了解您的索赔权益，以免错过法定时限。"
+    }
+  }
+}

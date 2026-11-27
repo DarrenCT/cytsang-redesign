@@ -1,0 +1,97 @@
+{
+  "title": "China Attesting Services",
+  "order": 6,
+  "icon": "seal",
+  "kind": "service",
+  "featured": true,
+  "summary": "Hong Kong documents attested by a China-Appointed Attesting Officer for use in Mainland China.",
+  "lede": "Documents and facts arising in Hong Kong, attested for use in Mainland China by a China-Appointed Attesting Officer.",
+  "overview": "Mainland authorities, courts, and counterparties generally require Hong Kong documents to be attested by a China-Appointed Attesting Officer — a Hong Kong solicitor appointed by the Ministry of Justice of the People's Republic of China — before they will be accepted. Mr. Tsang holds that appointment.\n\nAfter attestation, documents are sent to China Legal Service (H.K.) Ltd. for sealing and transfer. We handle that step for you and tell you at the outset how long the whole process is likely to take.",
+  "matters": [
+    "Declarations of marital status",
+    "Inheritance & succession documents",
+    "Powers of attorney",
+    "Company documents & board resolutions",
+    "Mainland property transactions",
+    "Declarations of kinship"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/notary-public.json",
+    "src/content/practice/wills-probate.json",
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/conveyancing.json"
+  ],
+  "faqs": [
+    {
+      "q": "How is this different from notarisation?",
+      "a": "A Notary Public authenticates documents for use overseas. Documents for use in Mainland China go through the attesting officer system instead. Tell us where your document will be used and we will confirm which you need."
+    },
+    {
+      "q": "What should I bring to the appointment?",
+      "a": "Usually your identity document and the originals of any supporting papers. Requirements vary with the type of document, so we will send you a checklist beforehand."
+    }
+  ],
+  "cta": {
+    "heading": "Need a document for use in the Mainland?",
+    "text": "Tell us what the document is for and we'll confirm exactly what is required."
+  },
+  "tc": {
+    "title": "中國公証服務",
+    "summary": "由中國委託公証人辦理供中國內地使用的香港法律文件公証及轉遞。",
+    "lede": "由中國委託公証人就發生於香港的法律行為、有法律意義的事實及文書辦理公証，供中國內地使用。",
+    "overview": "中國內地政府部門、法院及交易方一般要求香港文件須經中華人民共和國司法部委任的中國委託公証人辦理公証，方獲接納。曾重瑜律師為中國委託公証人。\n\n文件完成公証後，須送交中國法律服務（香港）有限公司加章轉遞。本所會全程代為安排，並於開始前向您清楚說明所需文件及預計時間。",
+    "matters": [
+      "申請同內地人士結婚聲明書",
+      "內地遺產繼承及放棄繼承聲明",
+      "個人及公司授權委託書",
+      "香港公司註冊資料及董事會決議証明",
+      "內地房地產買賣及按揭委託",
+      "親屬關係及扶養聲明書"
+    ],
+    "faqs": [
+      {
+        "q": "中國公証與國際公証有什麼分別？",
+        "a": "國際公証人負責辦理供海外國家使用的公証文件；供中國內地使用的香港文件則須透過中國委託公証人制度辦理。告知我們文件的使用地點，我們便能為您確認。"
+      },
+      {
+        "q": "預約辦理時需要帶備什麼文件？",
+        "a": "一般須攜帶有效身份證明文件及相關證明文件正本。不同類型公証的要求各有差異，我們會於會面前提供所需文件清單。"
+      }
+    ],
+    "cta": {
+      "heading": "需要辦理供中國內地使用的文件？",
+      "text": "告知我們文件用途，我們會即時確認所需手續及文件清單。"
+    }
+  },
+  "sc": {
+    "title": "中国公证服务",
+    "summary": "由中国委托公证人办理供中国内地使用的香港法律文件公证及转递。",
+    "lede": "由中国委托公证人就发生于香港的法律行为、有法律意义的事实及文书办理公证，供中国内地使用。",
+    "overview": "中国内地政府部门、法院及交易方一般要求香港文件须经中华人民共和国司法部委任的中国委托公证人办理公证，方获接纳。曾重瑜律师为中国委托公证人。\n\n文件完成公证后，须送交中国法律服务（香港）有限公司加章转递。本所会全程代为安排，并于开始前向您清楚说明所需文件及预计时间。",
+    "matters": [
+      "申请同内地人士结婚声明书",
+      "内地遗产继承及放弃继承声明",
+      "个人及公司授权委托书",
+      "香港公司注册资料及董事会决议证明",
+      "内地房地产买卖及按揭委托",
+      "亲属关系及扶养声明书"
+    ],
+    "faqs": [
+      {
+        "q": "中国公证与国际公证有什么分别？",
+        "a": "国际公证人负责办理供海外国家使用的公证文件；供中国内地使用的香港文件则须通过中国委托公证人制度办理。告知我们文件的使用地点，我们便能为您确认。"
+      },
+      {
+        "q": "预约办理时需要带备什么文件？",
+        "a": "一般须携带有效身份证明文件及相关证明文件正本。不同类型公证的要求各有差异，我们会于会面前提供所需文件清单。"
+      }
+    ],
+    "cta": {
+      "heading": "需要办理供中国内地使用的文件？",
+      "text": "告知我们文件用途，我们会即时确认所需手续及文件清单。"
+    }
+  }
+}

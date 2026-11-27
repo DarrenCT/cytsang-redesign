@@ -1,0 +1,96 @@
+{
+  "title": "Criminal Litigation",
+  "order": 8,
+  "icon": "shield",
+  "kind": "contentious",
+  "featured": false,
+  "summary": "Defence representation from investigation through to trial and appeal.",
+  "lede": "Defence representation at every stage — from the first interview under caution to trial and appeal.",
+  "overview": "Being investigated or charged is one of the most stressful experiences a person can face. We explain plainly what is happening, what the prosecution must prove, and what your options are, and then prepare your case thoroughly.\n\nCriminal litigation is a core part of the firm's practice. We advise from the moment an investigation begins and represent defendants through trial, sentencing, and appeal.",
+  "matters": [
+    "Advice during investigations & interviews",
+    "Bail applications",
+    "Magistrates' Court trials",
+    "District Court & High Court trials",
+    "Mitigation & sentencing",
+    "Appeals against conviction & sentence"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/civil-litigation.json",
+    "src/content/practice/personal-injury.json",
+    "src/content/practice/immigration.json"
+  ],
+  "faqs": [
+    {
+      "q": "I've been asked to attend a police interview. What should I do?",
+      "a": "Take legal advice before you answer questions. You are entitled to consult a lawyer, and what is said at this early stage often shapes the rest of the case."
+    },
+    {
+      "q": "Can I get legal aid in a criminal case?",
+      "a": "Possibly. The Duty Lawyer Service covers most Magistrates' Court cases, and the Legal Aid Department handles cases in the higher courts, subject to eligibility. We can explain which applies to you."
+    }
+  ],
+  "cta": {
+    "heading": "Facing an investigation or charge?",
+    "text": "Contact us as early as possible. Early advice makes a real difference."
+  },
+  "tc": {
+    "title": "刑事訴訟",
+    "summary": "由調查階段、保釋申請以至各級法院審訊、求情及上訴的刑事辯護代表。",
+    "lede": "於刑事程序的每一階段提供辯護支援——由首次警誡會面以至審訊及上訴。",
+    "overview": "面對執法部門調查或刑事檢控往往令人倍感壓力。我們會以淺白清晰的方式向您說明案情、控方的舉證責任以及您的各項選擇，並周詳準備辯護工作。\n\n刑事訴訟是本所的核心業務之一。我們由調查展開之初便介入提供意見，並代表被告出庭應訊、處理求情判刑及上訴程序。",
+    "matters": [
+      "執法部門調查及警誡會面法律意見",
+      "保釋申請",
+      "裁判法院審訊",
+      "區域法院及高等法院審訊",
+      "求情及判刑陳詞",
+      "定罪及刑期上訴"
+    ],
+    "faqs": [
+      {
+        "q": "警方要求我協助調查或錄取口供，我應該怎麼辦？",
+        "a": "在回答任何問題前應先徵詢法律意見。您有權聯絡律師；於調查初期所作的陳述往往對整個案件影響深遠。"
+      },
+      {
+        "q": "刑事案件可以申請法律援助嗎？",
+        "a": "視乎案件級別及資格而定。當值律師服務涵蓋大部分裁判法院案件，而區域法院及高等法院案件則由法律援助署處理。我們可向您說明適用的安排。"
+      }
+    ],
+    "cta": {
+      "heading": "正面對調查或刑事檢控？",
+      "text": "請盡早與我們聯絡。及早取得法律意見至關重要。"
+    }
+  },
+  "sc": {
+    "title": "刑事诉讼",
+    "summary": "由调查阶段、保释申请以至各级法院审讯、求情及上诉的刑事辩护代表。",
+    "lede": "于刑事程序的每一阶段提供辩护支援——由首次警诫会面以至审讯及上诉。",
+    "overview": "面对执法部门调查或刑事检控往往令人倍感压力。我们会以浅白清晰的方式向您说明案情、控方的举证责任以及您的各项选择，并周详准备辩护工作。\n\n刑事诉讼是本所的核心业务之一。我们由调查展开之初便介入提供意见，并代表被告出庭应讯、处理求情判刑及上诉程序。",
+    "matters": [
+      "执法部门调查及警诫会面法律意见",
+      "保释申请",
+      "裁判法院审讯",
+      "区域法院及高等法院审讯",
+      "求情及判刑陈词",
+      "定罪及刑期上诉"
+    ],
+    "faqs": [
+      {
+        "q": "警方要求我协助调查或录取口供，我应该怎么办？",
+        "a": "在回答任何问题前应先征询法律意见。您有权联络律师；于调查初期所作的陈述往往对整个案件影响深远。"
+      },
+      {
+        "q": "刑事案件可以申请法律援助吗？",
+        "a": "视乎案件级别及资格而定。当值律师服务涵盖大部分裁判法院案件，而区域法院及高等法院案件则由法律援助署处理。我们可向您说明适用的安排。"
+      }
+    ],
+    "cta": {
+      "heading": "正面对调查或刑事检控？",
+      "text": "请尽早与我们联络。及早取得法律意见至关重要。"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Intellectual Property",
+  "order": 4,
+  "icon": "star",
+  "kind": "contentious",
+  "featured": true,
+  "summary": "Copyright, design, patent, and trademark disputes — contentious and advisory.",
+  "lede": "Protecting and enforcing brands, designs, and creative work in Hong Kong — on both the contentious and the advisory side.",
+  "overview": "Intellectual property is often a business's most valuable asset and its least protected. We help clients secure their rights properly and act quickly when those rights are infringed.\n\nOur intellectual property work covers both sides of the practice: advisory matters such as registration, licensing, and assignment, and contentious matters involving copyright, designs, patents, and trade marks.",
+  "matters": [
+    "Trade mark registration & oppositions",
+    "Trade mark infringement & passing off",
+    "Copyright disputes",
+    "Registered designs",
+    "Patent disputes",
+    "Licensing & assignments"
+  ],
+  "contacts": [
+    "src/content/people/kwan.json",
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/corporate-commercial.json",
+    "src/content/practice/civil-litigation.json",
+    "src/content/practice/employment.json"
+  ],
+  "faqs": [
+    {
+      "q": "My trade mark is registered elsewhere. Is it protected in Hong Kong?",
+      "a": "Not automatically. Trade mark rights are territorial — registration in Mainland China or another country does not by itself protect a mark in Hong Kong, which maintains its own register."
+    },
+    {
+      "q": "Someone is copying our product. What should we do first?",
+      "a": "Gather evidence of the copying and of your own rights, and take advice before contacting the other side. The right first step — a letter, a negotiated undertaking, or court proceedings — depends on what you own and what you want to achieve."
+    }
+  ],
+  "cta": {
+    "heading": "Need to protect or enforce your rights?",
+    "text": "Speak with our intellectual property team about your position and your options."
+  },
+  "tc": {
+    "title": "知識產權",
+    "summary": "版權、外觀設計、專利及商標爭議——涵蓋訴訟及非訴訟顧問事務。",
+    "lede": "於香港保護及維權您的品牌、外觀設計及創作成果——兼顧訴訟及商業顧問服務。",
+    "overview": "知識產權往往是企業最具價值的資產，卻也最容易缺乏充分保障。我們協助客戶妥善確立權利，並在權益受侵害時迅速採取行動。\n\n本所知識產權業務涵蓋訴訟與非訴訟兩大範疇：包括商標註冊、特許授權及轉讓等顧問事務，以及涉及版權、外觀設計、專利及商標侵權的訴訟爭議。",
+    "matters": [
+      "商標註冊及反對程序",
+      "商標侵權及假冒訴訟",
+      "版權爭議",
+      "註冊外觀設計",
+      "專利糾紛",
+      "知識產權特許及轉讓"
+    ],
+    "faqs": [
+      {
+        "q": "我的商標已在其他地區註冊，在香港會自動受保護嗎？",
+        "a": "不會。商標權具地域性——在中國內地或海外註冊的商標並不會自動在香港獲得保護，香港設有獨立的商標註冊制度。"
+      },
+      {
+        "q": "發現有人抄襲我們的產品，第一步應該做什麼？",
+        "a": "請先保存抄襲證據及自身的權利證明，並在聯絡對方前徵詢法律意見。最適當的第一步——發律師信、要求承諾停止侵權，抑或展開訴訟——取決於您所持權利及商業目標。"
+      }
+    ],
+    "cta": {
+      "heading": "需要保護或維護您的知識產權？",
+      "text": "歡迎與本所知識產權團隊商討您的立場與行動方案。"
+    }
+  },
+  "sc": {
+    "title": "知识产权",
+    "summary": "版权、外观设计、专利及商标争议——涵盖诉讼及非诉讼顾问事务。",
+    "lede": "于香港保护及维权您的品牌、外观设计及创作成果——兼顾诉讼及商业顾问服务。",
+    "overview": "知识产权往往是企业最具价值的资产，却也最容易缺乏充分保障。我们协助客户妥善确立权利，并在权益受侵害时迅速采取行动。\n\n本所知识产权业务涵盖诉讼与非诉讼两大范畴：包括商标注册、许可授权及转让等顾问事务，以及涉及版权、外观设计、专利及商标侵权的诉讼争议。",
+    "matters": [
+      "商标注册及反对程序",
+      "商标侵权及假冒诉讼",
+      "版权争议",
+      "注册外观设计",
+      "专利纠纷",
+      "知识产权许可及转让"
+    ],
+    "faqs": [
+      {
+        "q": "我的商标已在其他地区注册，在香港会自动受保护吗？",
+        "a": "不会。商标权具地域性——在中国内地或海外注册的商标并不会自动在香港获得保护，香港设有独立的商标注册制度。"
+      },
+      {
+        "q": "发现有人抄袭我们的产品，第一步应该做什么？",
+        "a": "请先保存抄袭证据及自身的权利证明，并在联络对方前征询法律意见。最适当的第一步——发律师函、要求承诺停止侵权，抑或展开诉讼——取决于您所持权利及商业目标。"
+      }
+    ],
+    "cta": {
+      "heading": "需要保护或维护您的知识产权？",
+      "text": "欢迎与本所知识产权团队商讨您的立场与行动方案。"
+    }
+  }
+}

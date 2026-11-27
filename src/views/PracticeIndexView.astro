@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import SubHero from '../components/SubHero.astro';
+import PracticeCard from '../components/PracticeCard.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { getPracticeAreas } from '../data/practice';
+import { ui, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const page = ui[locale].practiceIndex;
+const areas = await getPracticeAreas(locale);
+---
+
+<Base locale={locale} title={page.title} description={page.description}>
+  <SubHero
+    locale={locale}
+    eyebrow={page.eyebrow}
+    title={page.heroTitle}
+    lede={page.heroLede}
+    crumbs={[{ label: page.title }]}
+  />
+  <section class="block">
+    <div class="wrap">
+      <div class="grid">
+        {areas.map((entry) => <PracticeCard entry={entry} locale={locale} />)}
+      </div>
+    </div>
+  </section>
+  <CtaBand locale={locale} heading={page.ctaHeading} text={page.ctaText} />
+</Base>

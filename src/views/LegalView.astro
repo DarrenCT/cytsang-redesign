@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import SubHero from '../components/SubHero.astro';
+import { cmsPages } from '../data/site';
+import { ui, type Locale } from '../i18n/ui';
+import { pickText, renderMarkdown } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+  doc: 'disclaimer' | 'privacy';
+}
+
+const { locale, doc } = Astro.props;
+const l = ui[locale].legalPages;
+const title = doc === 'disclaimer' ? l.disclaimerTitle : l.privacyTitle;
+const description = doc === 'disclaimer' ? l.disclaimerDesc : l.privacyDesc;
+const lede = doc === 'disclaimer' ? l.disclaimerLede : l.privacyLede;
+const source = cmsPages[doc];
+const bodyMd = pickText(locale, source.en, source.tc, source.sc);
+const bodyHtml = renderMarkdown(bodyMd);
+---
+
+<Base locale={locale} title={title} description={description}>
+  <SubHero
+    locale={locale}
+    eyebrow={l.eyebrow}
+    title={title}
+    lede={lede}
+    crumbs={[{ label: title }]}
+  />
+
+  <div class="wrap">
+    <div class="layout narrow">
+      <div class="prose">
+        <Fragment set:html={bodyHtml} />
+      </div>
+    </div>
+  </div>
+</Base>

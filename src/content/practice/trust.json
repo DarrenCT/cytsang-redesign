@@ -1,0 +1,97 @@
+{
+  "title": "Trust",
+  "order": 13,
+  "icon": "lock",
+  "kind": "advisory",
+  "featured": false,
+  "summary": "Trusts for succession and family provision, and advice to trustees and beneficiaries.",
+  "lede": "Trust arrangements for succession and family provision, and advice for trustees and beneficiaries on their rights and duties.",
+  "overview": "A trust can provide for family members, protect assets for the next generation, and give certainty about how wealth is managed. It needs to be set up carefully to do what is intended.\n\nWe advise those creating trusts, as well as trustees and beneficiaries who need to understand their position under an existing arrangement.",
+  "matters": [
+    "Family trusts",
+    "Declarations of trust",
+    "Trusts for minors",
+    "Trustee duties & powers",
+    "Variation of trusts",
+    "Advice to beneficiaries"
+  ],
+  "contacts": [
+    "src/content/people/tsang.json"
+  ],
+  "related": [
+    "src/content/practice/wills-probate.json",
+    "src/content/practice/conveyancing.json",
+    "src/content/practice/family.json",
+    "src/content/practice/corporate-commercial.json"
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a trust, or is a will enough?",
+      "a": "It depends on what you want to achieve. A will takes effect on death; a trust can hold and manage assets during your lifetime and afterwards. We explain the differences in the context of your own family and assets."
+    },
+    {
+      "q": "What does a trustee have to do?",
+      "a": "A trustee must manage the trust assets in the interests of the beneficiaries and in line with the trust deed. The duties are serious, and it is worth taking advice before accepting the role."
+    }
+  ],
+  "cta": {
+    "heading": "Thinking about the next generation?",
+    "text": "Speak with us about whether a trust is right for your family and how it would work."
+  },
+  "tc": {
+    "title": "信托",
+    "summary": "為財富傳承及家庭保障設立信托安排，並就受託人及受益人權責提供意見。",
+    "lede": "就家族傳承及家庭安排設立信托，並向受託人及受益人提供有關權利與責任的法律意見。",
+    "overview": "妥善設立的信托能照顧家庭成員、為下一代保障資產，並確保財富按您的意願穩妥管理，因此架構及契約條文必須審慎規劃。\n\n我們協助委託人設立各類信托，同時亦為現有信托的受託人及受益人就其法律地位與責任提供清晰建議。",
+    "matters": [
+      "家族信托設立",
+      "信托聲明書（Declarations of Trust）",
+      "未成年人信托安排",
+      "受託人職責及權力意見",
+      "信托條款修訂",
+      "受益人權益諮詢"
+    ],
+    "faqs": [
+      {
+        "q": "我需要設立信托，抑或訂立遺囑便足夠？",
+        "a": "視乎您的傳承目標而定。遺囑於身故後方生效；信托則可在您在世期間及身故後持續持有並管理資產。我們會按您的家庭與資產狀況說明兩者分別。"
+      },
+      {
+        "q": "擔任受託人需要負上什麼責任？",
+        "a": "受託人須嚴格按照信托契約，以受益人的最佳利益管理信托資產，所負受信責任重大。接受委任前值得先徵詢法律意見。"
+      }
+    ],
+    "cta": {
+      "heading": "正在規劃家族資產傳承？",
+      "text": "歡迎與我們商討信托是否適合您的家庭及具體運作方式。"
+    }
+  },
+  "sc": {
+    "title": "信托",
+    "summary": "为财富传承及家庭保障设立信托安排，并就受托人及受益人权责提供意见。",
+    "lede": "就家族传承及家庭安排设立信托，并向受托人及受益人提供有关权利与责任的法律意见。",
+    "overview": "妥善设立的信托能照顾家庭成员、为下一代保障资产，并确保财富按您的意愿稳妥管理，因此架构及契约条文必须审慎规划。\n\n我们协助委托人设立各类信托，同时亦为现有信托的受托人及受益人就其法律地位与责任提供清晰建议。",
+    "matters": [
+      "家族信托设立",
+      "信托声明书（Declarations of Trust）",
+      "未成年人信托安排",
+      "受托人职责及权力意见",
+      "信托条款修订",
+      "受益人权益咨询"
+    ],
+    "faqs": [
+      {
+        "q": "我需要设立信托，抑或订立遗嘱便足够？",
+        "a": "视乎您的传承目标而定。遗嘱于身故后方生效；信托则可在您在世期间及身故后持续持有并管理资产。我们会按您的家庭与资产状况说明两者分别。"
+      },
+      {
+        "q": "担任受托人需要负上什么责任？",
+        "a": "受托人须严格按照信托契约，以受益人的最佳利益管理信托资产，所负受信责任重大。接受委任前值得先征询法律意见。"
+      }
+    ],
+    "cta": {
+      "heading": "正在规划家族资产传承？",
+      "text": "欢迎与我们商讨信托是否适合您的家庭及具体运作方式。"
+    }
+  }
+}

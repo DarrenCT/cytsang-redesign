@@ -1,0 +1,33 @@
+{
+  "name": "Ms. Chan Wai Ling",
+  "role": "Consultant",
+  "active": true,
+  "featuredOnHome": false,
+  "group": "team",
+  "order": 3,
+  "photo": "",
+  "initial": "C",
+  "summary": "",
+  "practice": "",
+  "academic": [],
+  "admissions": [],
+  "qualifications": [],
+  "tc": {
+    "name": "陳維寧律師",
+    "role": "顧問律師",
+    "summary": "",
+    "practice": "",
+    "academic": [],
+    "admissions": [],
+    "qualifications": []
+  },
+  "sc": {
+    "name": "陈维宁律师",
+    "role": "顾问律师",
+    "summary": "",
+    "practice": "",
+    "academic": [],
+    "admissions": [],
+    "qualifications": []
+  }
+}

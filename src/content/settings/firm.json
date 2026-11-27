@@ -1,0 +1,58 @@
+{
+  "announcement": {
+    "enabled": false,
+    "en": "",
+    "tc": "",
+    "sc": ""
+  },
+  "name": "C.Y. Tsang & Co., Solicitors",
+  "shortName": "C.Y. Tsang & Co.",
+  "nameTc": "曾重瑜律師事務所",
+  "nameSc": "曾重瑜律师事务所",
+  "founded": 2007,
+  "tel": "3583 2601",
+  "telHref": "tel:+85235832601",
+  "fax": "3583 2604",
+  "email": "info@cytsang.com",
+  "officeHours": {
+    "en": "Monday to Friday, 9:00 am – 6:00 pm (by appointment)",
+    "tc": "星期一至星期五，上午9時至下午6時（敬請預約）",
+    "sc": "星期一至星期五，上午9时至下午6时（敬请预约）"
+  },
+  "address": {
+    "linesEn": [
+      "23/F, Kam Sang Building",
+      "No. 257 Des Voeux Road Central",
+      "Sheung Wan, Hong Kong"
+    ],
+    "oneLineEn": "23/F, Kam Sang Building, 257 Des Voeux Road Central, Sheung Wan, Hong Kong",
+    "noteEn": "Above Sheung Wan MTR Station, Exit B",
+    "linesTc": [
+      "香港上環德輔道中257號",
+      "錦甡大廈23樓"
+    ],
+    "oneLineTc": "香港上環德輔道中257號錦甡大廈23樓",
+    "noteTc": "上環港鐵站B出口樓上",
+    "linesSc": [
+      "香港上环德辅道中257号",
+      "锦甡大厦23楼"
+    ],
+    "oneLineSc": "香港上环德辅道中257号锦甡大厦23楼",
+    "noteSc": "上环港铁站B出口楼上",
+    "mapQuery": "Kam Sang Building, 257 Des Voeux Road Central, Sheung Wan, Hong Kong"
+  },
+  "links": [
+    {
+      "en": "Department of Justice",
+      "tc": "香港特別行政區律政司",
+      "sc": "香港特别行政区律政司",
+      "url": "https://www.doj.gov.hk"
+    },
+    {
+      "en": "The Law Society of Hong Kong",
+      "tc": "香港律師會",
+      "sc": "香港律师会",
+      "url": "https://www.hklawsoc.org.hk"
+    }
+  ]
+}

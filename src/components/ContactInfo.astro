@@ -1,20 +1,47 @@
 ---
-import { site } from '../data/site';
+import { getAddress, getOfficeHours, site } from '../data/site';
+import { ui, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale?: Locale;
+  showDisclaimer?: boolean;
+}
+
+const { locale = 'en', showDisclaimer = false } = Astro.props;
+const t = ui[locale].contactPage;
+const addr = getAddress(locale);
+const hours = getOfficeHours(locale);
 ---
 
 <div>
   <div class="info-row">
-    <div class="k">Office</div>
+    <div class="k">{t.labelOffice}</div>
     <div class="v">
-      {site.address.lines.map((line) => <>{line}<br /></>)}
-      <span class="note">{site.address.note}</span>
+      {addr.lines.map((line) => <>{line}<br /></>)}
+      <span class="note">{addr.note}</span>
     </div>
   </div>
-  <div class="info-row"><div class="k">Telephone</div><div class="v"><a href={site.telHref}>{site.tel}</a></div></div>
-  <div class="info-row"><div class="k">Fax</div><div class="v">{site.fax}</div></div>
-  <div class="info-row"><div class="k">Email</div><div class="v"><a href={`mailto:${site.email}`}>{site.email}</a></div></div>
-  <div class="contact-actions">
-    <a class="btn" href={site.telHref}>Call {site.tel}</a>
-    <a class="btn ghost" href={`mailto:${site.email}`}>Email the firm</a>
+  {hours && (
+    <div class="info-row">
+      <div class="k">{t.labelHours}</div>
+      <div class="v">{hours}</div>
+    </div>
+  )}
+  <div class="info-row">
+    <div class="k">{t.labelTel}</div>
+    <div class="v"><a href={site.telHref}>{site.tel}</a></div>
   </div>
+  <div class="info-row">
+    <div class="k">{t.labelFax}</div>
+    <div class="v">{site.fax}</div>
+  </div>
+  <div class="info-row">
+    <div class="k">{t.labelEmail}</div>
+    <div class="v"><a href={`mailto:${site.email}`}>{site.email}</a></div>
+  </div>
+  <div class="contact-actions">
+    <a class="btn" href={site.telHref}>{t.callPrefix}{site.tel}</a>
+    <a class="btn ghost" href={`mailto:${site.email}`}>{t.emailBtn}</a>
+  </div>
+  {showDisclaimer && <p class="confidentiality-note">{t.confidentialityNote}</p>}
 </div>
